@@ -1,0 +1,1042 @@
+{
+  "generated_at": "2026-02-14T14:24:38Z",
+  "extractions_root": "/LAB/@thesis/layflow/datalab_extraction",
+  "id_mapping": "/LAB/@thesis/layflow/driftlayra/backend/data/id_mapping.json",
+  "renamed": 129,
+  "already": 0,
+  "blocked": 0,
+  "entries": [
+    {
+      "doc_id": "005cc0ba0b8cdea3d7e75f2bd73d57a0b22ef6fbd6219c25780302988a1712c0",
+      "old_name": "005cc0ba0b8cdea3d7e75f2bd73d57a0b22ef6fbd6219c25780302988a1712c0",
+      "new_name": "2016 - Morris - Royal pharmaceuticals Bioprospecting rights and traditional authority in South Africa",
+      "filename": "2016 - Morris - Royal pharmaceuticals Bioprospecting rights and traditional authority in South Africa.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "02423ba6776448a4d580e12344b782c4452fee010228be8bb9dde6a0a298430e",
+      "old_name": "02423ba6776448a4d580e12344b782c4452fee010228be8bb9dde6a0a298430e",
+      "new_name": "2020 - Unknown - Journal of Medical Research and Practice",
+      "filename": "2020 - Unknown - Journal of Medical Research and Practice.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "03a21fca7924b11edfbdf7368b5f07bbbb6ca1bd163063bcb8fd0540b730df13",
+      "old_name": "03a21fca7924b11edfbdf7368b5f07bbbb6ca1bd163063bcb8fd0540b730df13",
+      "new_name": "2019 - JAPR - JAPR Galley Proof",
+      "filename": "2019 - JAPR - JAPR Galley Proof.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "051918b831a384fa29d5fdc18a97d90c777ab765235fe213066cc6092f908732",
+      "old_name": "051918b831a384fa29d5fdc18a97d90c777ab765235fe213066cc6092f908732",
+      "new_name": "2014 - Valente - Correlates of hyperdiversity in southern African ice plants Aizoaceae",
+      "filename": "2014 - Valente - Correlates of hyperdiversity in southern African ice plants Aizoaceae.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "06622a35a6789bcf22cd7b982177703c9464bb7fd079b9ba8dc15420ad133e7c",
+      "old_name": "06622a35a6789bcf22cd7b982177703c9464bb7fd079b9ba8dc15420ad133e7c",
+      "new_name": "2019 - Koob - Neurocircuitry of Addiction",
+      "filename": "2019 - Koob - Neurocircuitry of Addiction.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "0aca62844ea22babe406783fd6165f447e5d375cf47aa24ecafa2be7dde2a511",
+      "old_name": "0aca62844ea22babe406783fd6165f447e5d375cf47aa24ecafa2be7dde2a511",
+      "new_name": "2021 - Luo - Asymmetric total synthesis and antidepressant activity of sila-mesembranol bearing a silicon stereocenter",
+      "filename": "2021 - Luo - Asymmetric total synthesis and antidepressant activity of sila-mesembranol bearing a silicon stereocenter.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "0c02c901066f553ff48cbb0a6d75952358157d7eaea27ad992e46c93343d2681",
+      "old_name": "0c02c901066f553ff48cbb0a6d75952358157d7eaea27ad992e46c93343d2681",
+      "new_name": "2007 - Stafford - Monoamine oxidase inhibition by southern African traditional medicinal plants",
+      "filename": "2007 - Stafford - Monoamine oxidase inhibition by southern African traditional medicinal plants.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "0cc02816f2f93948f7dcf55a9321bf7e477d2e7e678c77ff6c67fa4a664c5bcd",
+      "old_name": "0cc02816f2f93948f7dcf55a9321bf7e477d2e7e678c77ff6c67fa4a664c5bcd",
+      "new_name": "2025 - Hammam - Comparative study of the bioactivities of Mesembryanthemum crystallinum polysaccharides and their co",
+      "filename": "2025 - Hammam - Comparative study of the bioactivities of Mesembryanthemum crystallinum polysaccharides and their co.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "0eab825fec026aa6ab17b321e598be2a2e020e6948829f6c62def167f8880967",
+      "old_name": "0eab825fec026aa6ab17b321e598be2a2e020e6948829f6c62def167f8880967",
+      "new_name": "2018 - Gericke - Kabbos Kwain The Past Present and Possible Future of Kanna",
+      "filename": "2018 - Gericke - Kabbos Kwain The Past Present and Possible Future of Kanna.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "0f7b5a269984e9d6fec84b55eff0732e206e587299c4cbbd32a475902b356c1a",
+      "old_name": "0f7b5a269984e9d6fec84b55eff0732e206e587299c4cbbd32a475902b356c1a",
+      "new_name": "2009 - Morris - Morris Duretto 101 Aizoaceae version 20091 Flora of Tasmania Online",
+      "filename": "2009 - Morris - Morris Duretto 101 Aizoaceae version 20091 Flora of Tasmania Online.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "10ae08204a6731805389864e2662fdf7def46be4fe4eb11e43263cb2c2045fa5",
+      "old_name": "10ae08204a6731805389864e2662fdf7def46be4fe4eb11e43263cb2c2045fa5",
+      "new_name": "2023 - Plant - The Importance of Sceletium tortuosum L. N.E. Brown and Its Viability as a Traditional African Medic",
+      "filename": "2023 - Plant - The Importance of Sceletium tortuosum L. N.E. Brown and Its Viability as a Traditional African Medic.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "17eaaa5e40da73d2b4b845313b6d7ec87f8599f06372faa614c96c47f50f2bb4",
+      "old_name": "17eaaa5e40da73d2b4b845313b6d7ec87f8599f06372faa614c96c47f50f2bb4",
+      "new_name": "2021 - Amit - In Silico Docking Analysis of Antidepressant Phytoconstituents of Sceletium tortuosum",
+      "filename": "2021 - Amit - In Silico Docking Analysis of Antidepressant Phytoconstituents of Sceletium tortuosum.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "1bc2a3f2074e8af605440bb35b11f266259dce4bba593804286bf763104b5994",
+      "old_name": "1bc2a3f2074e8af605440bb35b11f266259dce4bba593804286bf763104b5994",
+      "new_name": "2019 - Chen - To ferment or not to ferment Sceletium tortuosum - Do our ancestors hold the answer",
+      "filename": "2019 - Chen - To ferment or not to ferment Sceletium tortuosum - Do our ancestors hold the answer.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "1d3624f7b2942e4f735c351d42e4ae841061bb35485a5d9e1b4514ac2e67fa30",
+      "old_name": "1d3624f7b2942e4f735c351d42e4ae841061bb35485a5d9e1b4514ac2e67fa30",
+      "new_name": "2011 - Smith - The effects of Sceletium tortuosum in an in vivo model of psychological stress",
+      "filename": "2011 - Smith - The effects of Sceletium tortuosum in an in vivo model of psychological stress.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "20d0f18bf40fcbab8fa46c0fa1b40211049e179a3fc1bfb18602ce8015ec2e5f",
+      "old_name": "20d0f18bf40fcbab8fa46c0fa1b40211049e179a3fc1bfb18602ce8015ec2e5f",
+      "new_name": "2015 - Schifano - Novel psychoactive substances of interest for psychiatry",
+      "filename": "2015 - Schifano - Novel psychoactive substances of interest for psychiatry.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "21f3e26cfc33e27f1879c4df4a5e333b80db7764de71ce2112b15e720e3d066d",
+      "old_name": "21f3e26cfc33e27f1879c4df4a5e333b80db7764de71ce2112b15e720e3d066d",
+      "new_name": "2008 - Wyk - A review of Khoi-San and Cape Dutch medical ethnobotany",
+      "filename": "2008 - Wyk - A review of Khoi-San and Cape Dutch medical ethnobotany.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "2364c5b098e4baf420f58b0ea237448dd3544724ccf9951ffbfcaab16a78618a",
+      "old_name": "2364c5b098e4baf420f58b0ea237448dd3544724ccf9951ffbfcaab16a78618a",
+      "new_name": "2020 - Badmaev3 - Sceletium tortuosum Zembrin ameliorates experimentally induced anxiety in healthy volunteers",
+      "filename": "2020 - Badmaev3 - Sceletium tortuosum Zembrin ameliorates experimentally induced anxiety in healthy volunteers.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "2551ef7c32c3305276e5c566a22fb12200c8187ec3e9d48a6a8359b4dca79f42",
+      "old_name": "2551ef7c32c3305276e5c566a22fb12200c8187ec3e9d48a6a8359b4dca79f42",
+      "new_name": "2004 - World Bank - Indigenous knowledge local pathways to global development",
+      "filename": "2004 - World Bank - Indigenous knowledge local pathways to global development.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "26feab2940f1f1ca9e3cba38c0465fc9a00f7f763da7ded901803bfed9fbe943",
+      "old_name": "26feab2940f1f1ca9e3cba38c0465fc9a00f7f763da7ded901803bfed9fbe943",
+      "new_name": "2014 - Dimpfel - Electropharmacogram of Sceletium tortuosum extract based on spectral local field power in conscious",
+      "filename": "2014 - Dimpfel - Electropharmacogram of Sceletium tortuosum extract based on spectral local field power in conscious.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "2b19c2021fa59880b760a4b053c96c185cad043ff5a1184a3998f153812a4200",
+      "old_name": "2b19c2021fa59880b760a4b053c96c185cad043ff5a1184a3998f153812a4200",
+      "new_name": "2025 - Harvey - Neuro-Inflammatory and Behavioral Changes Are Selectively Reversed by Sceletium tortuosum Zembrin an",
+      "filename": "2025 - Harvey - Neuro-Inflammatory and Behavioral Changes Are Selectively Reversed by Sceletium tortuosum Zembrin an.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "2bd70ab446d0c5461f3feee6738e4dc29c84ca3d20e85b26822ac61609eefaf2",
+      "old_name": "2bd70ab446d0c5461f3feee6738e4dc29c84ca3d20e85b26822ac61609eefaf2",
+      "new_name": "2016 - Fajemiroye - Treatment of anxiety and depression medicinal plants in retrospect",
+      "filename": "2016 - Fajemiroye - Treatment of anxiety and depression medicinal plants in retrospect.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "2c9a5b31fd53fb61ca413c850b3960ab862304a4bd9c41efd5187b7ab547b356",
+      "old_name": "2c9a5b31fd53fb61ca413c850b3960ab862304a4bd9c41efd5187b7ab547b356",
+      "new_name": "2022 - PI - Psychological Effects of 8 Weeks Supplementation With Sceletium Tortuosum Extract Zembrin",
+      "filename": "2022 - PI - Psychological Effects of 8 Weeks Supplementation With Sceletium Tortuosum Extract Zembrin.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "2d78076333191bda346b23c6db3ec086d875bc4de37bca55597c3d5dbbfe9940",
+      "old_name": "2d78076333191bda346b23c6db3ec086d875bc4de37bca55597c3d5dbbfe9940",
+      "new_name": "2017 - Bolger - The PDE4 cAMP-Specific Phosphodiesterases Targets for Drugs with Antidepressant and Memory-Enhancing",
+      "filename": "2017 - Bolger - The PDE4 cAMP-Specific Phosphodiesterases Targets for Drugs with Antidepressant and Memory-Enhancing.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "2efc8f741e93b0c0d084c2ee2e0ec28b62d44d72456a9acffae0da885b372a6c",
+      "old_name": "2efc8f741e93b0c0d084c2ee2e0ec28b62d44d72456a9acffae0da885b372a6c",
+      "new_name": "2025 - Cuomo - Inflammatory and Immune Biomarkers in Mood Disorders From Mechanistic Pathways to Clinical Translati",
+      "filename": "2025 - Cuomo - Inflammatory and Immune Biomarkers in Mood Disorders From Mechanistic Pathways to Clinical Translati.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "2fd18cfd61b7a161327d0af92ec81f4197ff2565529d42b90d1d3439838878df",
+      "old_name": "2fd18cfd61b7a161327d0af92ec81f4197ff2565529d42b90d1d3439838878df",
+      "new_name": "2018 - Nordling - How decolonization could reshape South African science",
+      "filename": "2018 - Nordling - How decolonization could reshape South African science.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "31d7ecadae9de55d4eebac9e80af2eaf66a1f53b40aa80145562d55bfc770bc3",
+      "old_name": "31d7ecadae9de55d4eebac9e80af2eaf66a1f53b40aa80145562d55bfc770bc3",
+      "new_name": "2022 - Maphanga - Mesembryanthemum tortuosum L. alkaloids modify anxiety-like behaviour in a zebrafish model",
+      "filename": "2022 - Maphanga - Mesembryanthemum tortuosum L. alkaloids modify anxiety-like behaviour in a zebrafish model.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "36c9618847b67ee60c001832298f2eb6ca5b2ef9912750bd1ea4dba7b7622c57",
+      "old_name": "36c9618847b67ee60c001832298f2eb6ca5b2ef9912750bd1ea4dba7b7622c57",
+      "new_name": "2020 - Carlier - Pharmacology of Herbal Sexual Enhancers A Review of Psychiatric and Neurological Adverse Effects",
+      "filename": "2020 - Carlier - Pharmacology of Herbal Sexual Enhancers A Review of Psychiatric and Neurological Adverse Effects.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "37e9026a6acc778e9e24ef7d4a29ccdc1205a2768c75936c816071bb392f6003",
+      "old_name": "37e9026a6acc778e9e24ef7d4a29ccdc1205a2768c75936c816071bb392f6003",
+      "new_name": "2023 - ESSM - KH-001 alkaloid delays ejaculation in PCA rat model",
+      "filename": "2023 - ESSM - KH-001 alkaloid delays ejaculation in PCA rat model.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "3ad0751293dd273d47474c76d38511b2c57ee4e84a969d8ac71bfc3bc35cc163",
+      "old_name": "3ad0751293dd273d47474c76d38511b2c57ee4e84a969d8ac71bfc3bc35cc163",
+      "new_name": "2021 - Olatunji - Sceletium tortuosum A review on its phytochemistry pharmacokinetics biological and clinical activiti",
+      "filename": "2021 - Olatunji - Sceletium tortuosum A review on its phytochemistry pharmacokinetics biological and clinical activiti.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "3d59775f50324ae00d246f5f64bfb5a1131186bd0c34a98ac2deb0cb041b7d0d",
+      "old_name": "3d59775f50324ae00d246f5f64bfb5a1131186bd0c34a98ac2deb0cb041b7d0d",
+      "new_name": "2019 - Kiraly - Neuroimmune mechanisms of psychostimulant and opioid use disorders",
+      "filename": "2019 - Kiraly - Neuroimmune mechanisms of psychostimulant and opioid use disorders.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "446766f75b772164e9c9bbf25c183c756dd0c09af8ae481bf85b746b4d5d4908",
+      "old_name": "446766f75b772164e9c9bbf25c183c756dd0c09af8ae481bf85b746b4d5d4908",
+      "new_name": "2019 - Makolo - Mesembrine - The archetypal psycho-active Sceletium alkaloid",
+      "filename": "2019 - Makolo - Mesembrine - The archetypal psycho-active Sceletium alkaloid.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "467783dd698afc87114c37f9873084c3b8b4d2191d85c1f2d81342f7bc79934d",
+      "old_name": "467783dd698afc87114c37f9873084c3b8b4d2191d85c1f2d81342f7bc79934d",
+      "new_name": "2014 - Schell - Sceletium tortuosum and Mesembrine A Potential Alternative Treatment for Depression",
+      "filename": "2014 - Schell - Sceletium tortuosum and Mesembrine A Potential Alternative Treatment for Depression.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "476a83db485c154d92dab06865754e6a53dfa3cc85c93bfb4075f948a1a4403c",
+      "old_name": "476a83db485c154d92dab06865754e6a53dfa3cc85c93bfb4075f948a1a4403c",
+      "new_name": "2013 - Street - Commercially Important Medicinal Plants of South Africa A Review",
+      "filename": "2013 - Street - Commercially Important Medicinal Plants of South Africa A Review.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "47bb9f34dbff49f8a26fd5c726dec7f227222beb0c56bd8e70f360b55cade0bc",
+      "old_name": "47bb9f34dbff49f8a26fd5c726dec7f227222beb0c56bd8e70f360b55cade0bc",
+      "new_name": "2023 - Viljoen - The South African Herbal Pharmacopoeia Monographs of Medicinal and Aromatic Plants",
+      "filename": "2023 - Viljoen - The South African Herbal Pharmacopoeia Monographs of Medicinal and Aromatic Plants.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "49380199c00df6d1a752e852bda5e67cee6069b765f043e34ff75148214ffc67",
+      "old_name": "49380199c00df6d1a752e852bda5e67cee6069b765f043e34ff75148214ffc67",
+      "new_name": "2025 - ed. - The Indigenous World",
+      "filename": "2025 - ed. - The Indigenous World.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "4a45e73b9efc19ab224fcc38d3caed60e325c507a9411c1031da82bb5b029a49",
+      "old_name": "4a45e73b9efc19ab224fcc38d3caed60e325c507a9411c1031da82bb5b029a49",
+      "new_name": "2012 - Wen - The phosphodiesterase-4 PDE4 inhibitor rolipram decreases ethanol seeking and consumption in alcohol",
+      "filename": "2012 - Wen - The phosphodiesterase-4 PDE4 inhibitor rolipram decreases ethanol seeking and consumption in alcohol.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "4df81e0c37abbba949c86f5e57a7cd1541b6e86d8ef835ac59d2950b408b4f7f",
+      "old_name": "4df81e0c37abbba949c86f5e57a7cd1541b6e86d8ef835ac59d2950b408b4f7f",
+      "new_name": "2014 - Murbach - A toxicological safety assessment of a standardized extract of Sceletium tortuosum Zembrin in rats",
+      "filename": "2014 - Murbach - A toxicological safety assessment of a standardized extract of Sceletium tortuosum Zembrin in rats.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "5562327d819b283f625b99f98ffe46426958028187613d38782823c76b689d5b",
+      "old_name": "5562327d819b283f625b99f98ffe46426958028187613d38782823c76b689d5b",
+      "new_name": "2008 - Stafford - Review on plants with CNS-effects used in traditional South African medicine against mental diseases",
+      "filename": "2008 - Stafford - Review on plants with CNS-effects used in traditional South African medicine against mental diseases.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "57592faf6d7c193945b54872e1eaa321680b95918edb2c6c249d69eb7246a5cc",
+      "old_name": "57592faf6d7c193945b54872e1eaa321680b95918edb2c6c249d69eb7246a5cc",
+      "new_name": "2011 - Leonti - The future is written Impact of scripts on the cognition selection knowledge and transmission of med",
+      "filename": "2011 - Leonti - The future is written Impact of scripts on the cognition selection knowledge and transmission of med.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "577aa5df2f9723fdd3c8443acd31b664f6534dccb70042d15830a3a138ed6604",
+      "old_name": "577aa5df2f9723fdd3c8443acd31b664f6534dccb70042d15830a3a138ed6604",
+      "new_name": "2019 - Mintah - Medicinal Plants for Treatment of Prevalent Diseases",
+      "filename": "2019 - Mintah - Medicinal Plants for Treatment of Prevalent Diseases.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "5b84b472f8f855e4c510c7ee874bbc73d75984ba76cde2c4f99bd05c36dbbb11",
+      "old_name": "5b84b472f8f855e4c510c7ee874bbc73d75984ba76cde2c4f99bd05c36dbbb11",
+      "new_name": "2013 - Terburg - Acute Effects of Sceletium tortuosum Zembrin a Dual 5-HT Reuptake and PDE4 Inhibitor in the Human Am",
+      "filename": "2013 - Terburg - Acute Effects of Sceletium tortuosum Zembrin a Dual 5-HT Reuptake and PDE4 Inhibitor in the Human Am.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "5bd339a934f5ec76920233ea523ef890b41c224522204d7d55e4424c65aea4b3",
+      "old_name": "5bd339a934f5ec76920233ea523ef890b41c224522204d7d55e4424c65aea4b3",
+      "new_name": "2013 - Patnala - Chemotaxonomic studies of mesembrine-type alkaloids in Sceletium plant species",
+      "filename": "2013 - Patnala - Chemotaxonomic studies of mesembrine-type alkaloids in Sceletium plant species.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "5c6b070af8a80c43dc69787f252de588ef185830e89019b39228a26185a4f3d9",
+      "old_name": "5c6b070af8a80c43dc69787f252de588ef185830e89019b39228a26185a4f3d9",
+      "new_name": "2008 - Gericke - Sceletium a review update",
+      "filename": "2008 - Gericke - Sceletium a review update.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "5fa6981c5c42338b0b4f5f40d8f44776c6ff36a33bd681531ce71f1660400a10",
+      "old_name": "5fa6981c5c42338b0b4f5f40d8f44776c6ff36a33bd681531ce71f1660400a10",
+      "new_name": "2008 - Rothman - Dopamineserotonin releasers as medications for stimulant addictions",
+      "filename": "2008 - Rothman - Dopamineserotonin releasers as medications for stimulant addictions.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "603c4e536952d737cd7b84008a9dfac1c2d2a8414117b6ae441f4a359c15f033",
+      "old_name": "603c4e536952d737cd7b84008a9dfac1c2d2a8414117b6ae441f4a359c15f033",
+      "new_name": "2014 - Naoi - Modulation of monoamine oxidase MAO expression in neuropsychiatric disorders genetic and environment",
+      "filename": "2014 - Naoi - Modulation of monoamine oxidase MAO expression in neuropsychiatric disorders genetic and environment.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "62393cb3428c3b722c1f88bf89ed2f17df4d54f17ac6260cf192353363687cf1",
+      "old_name": "62393cb3428c3b722c1f88bf89ed2f17df4d54f17ac6260cf192353363687cf1",
+      "new_name": "2014 - Medicine - Proof of Concept Randomized Controlled Study of Cognition Effects of the Proprietary Extract Sceletium",
+      "filename": "2014 - Medicine - Proof of Concept Randomized Controlled Study of Cognition Effects of the Proprietary Extract Sceletium.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "686da3b38ea4bd83e83f2da7a38b33d966b03c7c1f5780900a3962a355743b6d",
+      "old_name": "686da3b38ea4bd83e83f2da7a38b33d966b03c7c1f5780900a3962a355743b6d",
+      "new_name": "2021 - Mandyam - Plasticity in the Hippocampus Neurogenesis and Drugs of Abuse",
+      "filename": "2021 - Mandyam - Plasticity in the Hippocampus Neurogenesis and Drugs of Abuse.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "6936d07003e4749dfe04caca9911537528b3235c10770fe874e5a20d24c88f2f",
+      "old_name": "6936d07003e4749dfe04caca9911537528b3235c10770fe874e5a20d24c88f2f",
+      "new_name": "2005 - Digby - Self-Medication and the Trade in Medicine within a Multi-Ethnic Context A Case Study of South Africa",
+      "filename": "2005 - Digby - Self-Medication and the Trade in Medicine within a Multi-Ethnic Context A Case Study of South Africa.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "6a28f41e6922ffb84122f3bb35bfbda6bae1c386deb1b240a3d1c14a28727286",
+      "old_name": "6a28f41e6922ffb84122f3bb35bfbda6bae1c386deb1b240a3d1c14a28727286",
+      "new_name": "2021 - Rombaut - Rombaut - PDE inhibition in distinct cell types to reclaim the balance of synaptic plastic",
+      "filename": "2021 - Rombaut - Rombaut - PDE inhibition in distinct cell types to reclaim the balance of synaptic plastic.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "6b7a120daa604a8066516dea689688937da295a941ed8f5425b8a901c6b8703c",
+      "old_name": "6b7a120daa604a8066516dea689688937da295a941ed8f5425b8a901c6b8703c",
+      "new_name": "2025 - Kaschula - Differential impact of extracts from distinct Sceletium tortuosum chemotypes on central neurotransmi",
+      "filename": "2025 - Kaschula - Differential impact of extracts from distinct Sceletium tortuosum chemotypes on central neurotransmi.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "6d49903670e540f3696aeafb7052b713c6263889f8ea0240742d20ec7961daf5",
+      "old_name": "6d49903670e540f3696aeafb7052b713c6263889f8ea0240742d20ec7961daf5",
+      "new_name": "1970 - Schultes - The Botanical and Chemical Distribution of Hallucinogens",
+      "filename": "1970 - Schultes - The Botanical and Chemical Distribution of Hallucinogens.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "6db0a2edff1393d0727031233857daeb557e3e5a6b9144d54c4949e639f60a7b",
+      "old_name": "6db0a2edff1393d0727031233857daeb557e3e5a6b9144d54c4949e639f60a7b",
+      "new_name": "2007 - Jin - Amaryllidaceae and Sceletium alkaloids",
+      "filename": "2007 - Jin - Amaryllidaceae and Sceletium alkaloids.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "6ed7a86a1f94adb0afdca277f6ae43475b02d33e59b00ce7b5506d7b2f0288b8",
+      "old_name": "6ed7a86a1f94adb0afdca277f6ae43475b02d33e59b00ce7b5506d7b2f0288b8",
+      "new_name": "2022 - Kalicharan - Ethnopharmacology and biological activities of the Aizoaceae",
+      "filename": "2022 - Kalicharan - Ethnopharmacology and biological activities of the Aizoaceae.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "6eefae41c70932775ef4bfd275f1e71b520927ac8f15e5b85526b6e16529d4f1",
+      "old_name": "6eefae41c70932775ef4bfd275f1e71b520927ac8f15e5b85526b6e16529d4f1",
+      "new_name": "2017 - Patnala - Sceletium Plant Species Alkaloidal Components Chemistry and Ethnopharmacology",
+      "filename": "2017 - Patnala - Sceletium Plant Species Alkaloidal Components Chemistry and Ethnopharmacology.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "6f48b2bdbd11f5fb1acb9293e07230d88ed5f65f77cb357b86113eb1f60b5b70",
+      "old_name": "6f48b2bdbd11f5fb1acb9293e07230d88ed5f65f77cb357b86113eb1f60b5b70",
+      "new_name": "2018 - Zhao - 1H-NMR and UPLC-MS metabolomics Functional tools for exploring chemotypic variation in Sceletium tor",
+      "filename": "2018 - Zhao - 1H-NMR and UPLC-MS metabolomics Functional tools for exploring chemotypic variation in Sceletium tor.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "71966000e650a8a6a193f633a17214dcc2dfca2b94d63eec6aa55428b853c0ea",
+      "old_name": "71966000e650a8a6a193f633a17214dcc2dfca2b94d63eec6aa55428b853c0ea",
+      "new_name": "2020 - El-Raouf - Taxonomic significance of leaves in family Aizoaceae",
+      "filename": "2020 - El-Raouf - Taxonomic significance of leaves in family Aizoaceae.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "7253eb2a21a4eb1ebe6b109677e06a3f7e3321d2db54ed31549accd4601549bb",
+      "old_name": "7253eb2a21a4eb1ebe6b109677e06a3f7e3321d2db54ed31549accd4601549bb",
+      "new_name": "2020 - Akinyede - Review Ethnopharmacology Therapeutic Properties and Nutritional Potentials of Carpobrotus edulis",
+      "filename": "2020 - Akinyede - Review Ethnopharmacology Therapeutic Properties and Nutritional Potentials of Carpobrotus edulis.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "729c0735dac33f261702afba004c6c1af012a6c4d27bac15d4f0e5f584c148d6",
+      "old_name": "729c0735dac33f261702afba004c6c1af012a6c4d27bac15d4f0e5f584c148d6",
+      "new_name": "1977 - Capps - Sceletium alkaloids Part 7 Structure and absolute stereochemistry of mesembrane",
+      "filename": "1977 - Capps - Sceletium alkaloids Part 7 Structure and absolute stereochemistry of mesembrane.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "7382843b9409386f14776585135629d6431917d0eb89454746dfb2c669a25098",
+      "old_name": "7382843b9409386f14776585135629d6431917d0eb89454746dfb2c669a25098",
+      "new_name": "2024 - Kang - The Glucose-Lowering Effect of Mesembryanthemum crystallinum and D-Pinitol Studies on Insulin Secret",
+      "filename": "2024 - Kang - The Glucose-Lowering Effect of Mesembryanthemum crystallinum and D-Pinitol Studies on Insulin Secret.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "75e18c76585aa3115d76090a7f0907701b0eac1e4a4a6d95f11913d3562a208f",
+      "old_name": "75e18c76585aa3115d76090a7f0907701b0eac1e4a4a6d95f11913d3562a208f",
+      "new_name": "1998 - al. - Depression in Parkinsons disease an EEG frequency analysis study",
+      "filename": "1998 - al. - Depression in Parkinsons disease an EEG frequency analysis study.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "776e4f547dde553eb90f31d8bff9ed6302db1a20a92b0128de10821b59aecf6e",
+      "old_name": "776e4f547dde553eb90f31d8bff9ed6302db1a20a92b0128de10821b59aecf6e",
+      "new_name": "2024 - Stafford - Skeletons in the closet Using a bibliometric lens to visualise phytochemical and pharmacological act",
+      "filename": "2024 - Stafford - Skeletons in the closet Using a bibliometric lens to visualise phytochemical and pharmacological act.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "77af0ae5e700e4295595bb6fca83538dc2cc34c72c39997eff2835861d2e24ea",
+      "old_name": "77af0ae5e700e4295595bb6fca83538dc2cc34c72c39997eff2835861d2e24ea",
+      "new_name": "2018 - Sandasi - Non-destructive quality assessment of herbal tea blends using hyperspectral imaging",
+      "filename": "2018 - Sandasi - Non-destructive quality assessment of herbal tea blends using hyperspectral imaging.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "7cf96c73ad07ecd2e02f96316c91fe60752b3eea5d4d08103f5f92139277dd82",
+      "old_name": "7cf96c73ad07ecd2e02f96316c91fe60752b3eea5d4d08103f5f92139277dd82",
+      "new_name": "2020 - al. - Ergogenic Effects of 8 Days of Sceletium tortuosum Supplementation on Mood Visual Tracking and React",
+      "filename": "2020 - al. - Ergogenic Effects of 8 Days of Sceletium tortuosum Supplementation on Mood Visual Tracking and React.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "7fcda9a247f3e82be7a72ce6ae277ec124c17ed7c8b2000c7cddb27ff1c0e9fe",
+      "old_name": "7fcda9a247f3e82be7a72ce6ae277ec124c17ed7c8b2000c7cddb27ff1c0e9fe",
+      "new_name": "2023 - Yates - Determinants of Addiction Neurobiological Behavioral Cognitive and Sociocultural Factors",
+      "filename": "2023 - Yates - Determinants of Addiction Neurobiological Behavioral Cognitive and Sociocultural Factors.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "80e0d273288af7f8b8747a050c40a9f4dadea6d8622210d259688d928c752eaf",
+      "old_name": "80e0d273288af7f8b8747a050c40a9f4dadea6d8622210d259688d928c752eaf",
+      "new_name": "2018 - Bennett - Immunomodulatory effects of Sceletium tortuosum TrimesemineTM elucidated in vitro_ Implications for",
+      "filename": "2018 - Bennett - Immunomodulatory effects of Sceletium tortuosum TrimesemineTM elucidated in vitro_ Implications for.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "85bfd77c6fffbfa150b23bbb9942a79527d689fa58e5cb6481cf4ea821d0f9ec",
+      "old_name": "85bfd77c6fffbfa150b23bbb9942a79527d689fa58e5cb6481cf4ea821d0f9ec",
+      "new_name": "2019 - Wyk - Ethnobotanical research in sub-Saharan Africa - documenting and analysing indigenous knowledge about",
+      "filename": "2019 - Wyk - Ethnobotanical research in sub-Saharan Africa - documenting and analysing indigenous knowledge about.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "860ac564e8bfc965037f00c7dae2d4e8e5b167683e8f8972134b4944e439e94f",
+      "old_name": "860ac564e8bfc965037f00c7dae2d4e8e5b167683e8f8972134b4944e439e94f",
+      "new_name": "2019 - Yin - Sceletorines A and B two minor novel dimeric alkaloids of Mesembryanthemum tortuosum synonym Sceleti",
+      "filename": "2019 - Yin - Sceletorines A and B two minor novel dimeric alkaloids of Mesembryanthemum tortuosum synonym Sceleti.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "8718d1412b12479293af4793a54dac41d06fdf67f55eac6276259594a243e825",
+      "old_name": "8718d1412b12479293af4793a54dac41d06fdf67f55eac6276259594a243e825",
+      "new_name": "2018 - Volkow - Neurobiology of addiction a neurocircuitry analysis",
+      "filename": "2018 - Volkow - Neurobiology of addiction a neurocircuitry analysis.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "88c3629a602a504e89923412790ef8bdea213cbd7d2375c77fa262008b4b6b0e",
+      "old_name": "88c3629a602a504e89923412790ef8bdea213cbd7d2375c77fa262008b4b6b0e",
+      "new_name": "2013 - Gericke - A Randomized Double-Blind Parallel-Group Placebo-Controlled Trial of Extract Sceletium tortuosum Zem",
+      "filename": "2013 - Gericke - A Randomized Double-Blind Parallel-Group Placebo-Controlled Trial of Extract Sceletium tortuosum Zem.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "8a63f953bdfcc05dddf86ee2569fef09c175ddc936459cf0b6af4e6c9ed06994",
+      "old_name": "8a63f953bdfcc05dddf86ee2569fef09c175ddc936459cf0b6af4e6c9ed06994",
+      "new_name": "2024 - Pickrell1 - The genetic prehistory of southern Africa",
+      "filename": "2024 - Pickrell1 - The genetic prehistory of southern Africa.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "8f553fb846eaa975e1e09e0a83ac592c3a24f11e20ba44e4635f02e5ed3c9427",
+      "old_name": "8f553fb846eaa975e1e09e0a83ac592c3a24f11e20ba44e4635f02e5ed3c9427",
+      "new_name": "2016 - Coetzee - High-mesembrine Sceletium extract Trimesemine is a monoamine releasing agent rather than only a sele",
+      "filename": "2016 - Coetzee - High-mesembrine Sceletium extract Trimesemine is a monoamine releasing agent rather than only a sele.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "921658649e2c4a0077513b2e092761900df42797bed4798d8aff88f1ef071b9c",
+      "old_name": "921658649e2c4a0077513b2e092761900df42797bed4798d8aff88f1ef071b9c",
+      "new_name": "2014 - Maurer - GC-MS LC-MSn LC-high resolution-MSn and NMR studies on the metabolism and toxicological detection of",
+      "filename": "2014 - Maurer - GC-MS LC-MSn LC-high resolution-MSn and NMR studies on the metabolism and toxicological detection of.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "93b1fff3b887d02417c5d0e1bc5116e7c379ec45a81b901b03f03db3af496d97",
+      "old_name": "93b1fff3b887d02417c5d0e1bc5116e7c379ec45a81b901b03f03db3af496d97",
+      "new_name": "2021 - Berk - Plant-based Medicines Phytoceuticals in the Treatment of Psychiatric Disorders A Meta-review of Meta",
+      "filename": "2021 - Berk - Plant-based Medicines Phytoceuticals in the Treatment of Psychiatric Disorders A Meta-review of Meta.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "946ecafb651b0489de97bcd250d7e2b2be78548676637e773a16433a4fa37a2d",
+      "old_name": "946ecafb651b0489de97bcd250d7e2b2be78548676637e773a16433a4fa37a2d",
+      "new_name": "2016 - Liu - Phosphodiesterase 4 inhibitors and drugs of abuse current knowledge and therapeutic opportunities",
+      "filename": "2016 - Liu - Phosphodiesterase 4 inhibitors and drugs of abuse current knowledge and therapeutic opportunities.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "951bea7d5e7c6bc8a86e445d305150c3593d444cf021b4557689d903a546426b",
+      "old_name": "951bea7d5e7c6bc8a86e445d305150c3593d444cf021b4557689d903a546426b",
+      "new_name": "2014 - Loria - Effects of Sceletium tortuosum in rats",
+      "filename": "2014 - Loria - Effects of Sceletium tortuosum in rats.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "9c9a8317bd193a94394f8295686d3dc73edf24f2b92abd9d086206ab72ebdec7",
+      "old_name": "9c9a8317bd193a94394f8295686d3dc73edf24f2b92abd9d086206ab72ebdec7",
+      "new_name": "2020 - Bhat - Phosphodiesterase-4 enzyme as a therapeutic target in neurological disorders",
+      "filename": "2020 - Bhat - Phosphodiesterase-4 enzyme as a therapeutic target in neurological disorders.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "9e32c903a26b045ee27b2d80e7feb779e01d8733991a579c3a34d3dacc56aaba",
+      "old_name": "9e32c903a26b045ee27b2d80e7feb779e01d8733991a579c3a34d3dacc56aaba",
+      "new_name": "2011 - Spina - PDE4-inhibitors A novel targeted therapy for obstructive airways disease",
+      "filename": "2011 - Spina - PDE4-inhibitors A novel targeted therapy for obstructive airways disease.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "9fbdb22ab94e8d5a48b084db9f4293be9dfc201b52f612e072dd7cdf2007dc7d",
+      "old_name": "9fbdb22ab94e8d5a48b084db9f4293be9dfc201b52f612e072dd7cdf2007dc7d",
+      "new_name": "2010 - Li - Phosphodiesterase-4D Knock-Out and RNA Interference-Mediated Knock-Down Enhance Memory and Increase",
+      "filename": "2010 - Li - Phosphodiesterase-4D Knock-Out and RNA Interference-Mediated Knock-Down Enhance Memory and Increase.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "9ff858c569e2c9eba13c75691501254f5d1b40efd3f0e2bc1aec99aa82a9cd40",
+      "old_name": "9ff858c569e2c9eba13c75691501254f5d1b40efd3f0e2bc1aec99aa82a9cd40",
+      "new_name": "2018 - Veale - NMR structural elucidation of channaine an unusual alkaloid from Sceletium tortuosum",
+      "filename": "2018 - Veale - NMR structural elucidation of channaine an unusual alkaloid from Sceletium tortuosum.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "a3231e297581c6fe3c29b37b8b4fb4da0ce91bbb6e508ce82d833270ba7e0f9b",
+      "old_name": "a3231e297581c6fe3c29b37b8b4fb4da0ce91bbb6e508ce82d833270ba7e0f9b",
+      "new_name": "2012 - Shikanga - The chemotypic variation of Sceletium tortuosum alkaloids and commercial product formulations",
+      "filename": "2012 - Shikanga - The chemotypic variation of Sceletium tortuosum alkaloids and commercial product formulations.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "a337d4ae0102195d819737bdba60b3bd47e6741fb47a8075307e7c6ffe9cf55f",
+      "old_name": "a337d4ae0102195d819737bdba60b3bd47e6741fb47a8075307e7c6ffe9cf55f",
+      "new_name": "2007 - Low - Different Histories of Buchu Euro-American Appropriation of San and Khoekhoe Knowledge of Buchu Plants",
+      "filename": "2007 - Low - Different Histories of Buchu Euro-American Appropriation of San and Khoekhoe Knowledge of Buchu Plants.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "a365679064d32324fe7594bd2fcded488f0ec1cea34b427c130cb7fe408aad30",
+      "old_name": "a365679064d32324fe7594bd2fcded488f0ec1cea34b427c130cb7fe408aad30",
+      "new_name": "2021 - al. - Sceletium for Managing Anxiety Depression and Cognitive Impairment A Traditional Herbal Medicine in",
+      "filename": "2021 - al. - Sceletium for Managing Anxiety Depression and Cognitive Impairment A Traditional Herbal Medicine in.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "a6bb044efb6aec7c737be1c3272f6b0a6aa46af603aaf3a36980b82e7d8dffa2",
+      "old_name": "a6bb044efb6aec7c737be1c3272f6b0a6aa46af603aaf3a36980b82e7d8dffa2",
+      "new_name": "2023 - Sibeko - Traditional perinatal plant knowledge in Sub-Saharan Africa Comprehensive compilation and secondary",
+      "filename": "2023 - Sibeko - Traditional perinatal plant knowledge in Sub-Saharan Africa Comprehensive compilation and secondary.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "a803aa84b125c388e9e51fc091c09dbd123a11c4bb7cfdd65aa9733b1614e2b0",
+      "old_name": "a803aa84b125c388e9e51fc091c09dbd123a11c4bb7cfdd65aa9733b1614e2b0",
+      "new_name": "2021 - Sreekissoon - In vitro and ex vivo vegetative propagation and cytokinin profiles of Sceletium tortuosum L. N. E. B",
+      "filename": "2021 - Sreekissoon - In vitro and ex vivo vegetative propagation and cytokinin profiles of Sceletium tortuosum L. N. E. B.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "a98dd4fe258c7fd81b667424ee32d2074868becdf3221a95d8de821a93ac441e",
+      "old_name": "a98dd4fe258c7fd81b667424ee32d2074868becdf3221a95d8de821a93ac441e",
+      "new_name": "2019 - Sanchez - Anxiety in obesity - Is neuroinflammation the critical link",
+      "filename": "2019 - Sanchez - Anxiety in obesity - Is neuroinflammation the critical link.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "acae3fbeef1f6add2a872e168e3be90c494e77731db0ab742da9c8e3d9b95226",
+      "old_name": "acae3fbeef1f6add2a872e168e3be90c494e77731db0ab742da9c8e3d9b95226",
+      "new_name": "2019 - Druart - Emerging Roles of Complement in Psychiatric Disorders",
+      "filename": "2019 - Druart - Emerging Roles of Complement in Psychiatric Disorders.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "acbdb9b99b36827b85fe51c4c31f5cc80d6f75d08aa09d556f5d65c13b0edff1",
+      "old_name": "acbdb9b99b36827b85fe51c4c31f5cc80d6f75d08aa09d556f5d65c13b0edff1",
+      "new_name": "2018 - Bennett - Sceletium tortuosum may delay chronic disease progression via alkaloid-dependent antioxidant or anti",
+      "filename": "2018 - Bennett - Sceletium tortuosum may delay chronic disease progression via alkaloid-dependent antioxidant or anti.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "ad0bb8f13a3e6ddfbcaf3c175688681502b8b27b3b99a59664de3415e1a8a81a",
+      "old_name": "ad0bb8f13a3e6ddfbcaf3c175688681502b8b27b3b99a59664de3415e1a8a81a",
+      "new_name": "2014 - Eiden - VMAT2 a dynamic regulator of brain monoaminergic neuronal function interacting with drugs of abuse",
+      "filename": "2014 - Eiden - VMAT2 a dynamic regulator of brain monoaminergic neuronal function interacting with drugs of abuse.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "adf2cbeef1cd6de51c128186bc964b97704bf01d76500a7dd8b48e78d8619b42",
+      "old_name": "adf2cbeef1cd6de51c128186bc964b97704bf01d76500a7dd8b48e78d8619b42",
+      "new_name": "2021 - Ateba - A Chewable Cure Kanna Biological and Pharmaceutical Properties of Sceletium tortuosum",
+      "filename": "2021 - Ateba - A Chewable Cure Kanna Biological and Pharmaceutical Properties of Sceletium tortuosum.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "adf86da8bd062667f07e8f0dfd706c24bb20b5f4fc9fd6915819d3efe8635363",
+      "old_name": "adf86da8bd062667f07e8f0dfd706c24bb20b5f4fc9fd6915819d3efe8635363",
+      "new_name": "2022 - al. - Antidepressant Effects of South African Plants An Appraisal of Ethnobotanical Surveys Ethnopharmacol",
+      "filename": "2022 - al. - Antidepressant Effects of South African Plants An Appraisal of Ethnobotanical Surveys Ethnopharmacol.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "ae5150a5bde747a67774636cdf5a87b24cde0102526e59a2154bbc9af4e81229",
+      "old_name": "ae5150a5bde747a67774636cdf5a87b24cde0102526e59a2154bbc9af4e81229",
+      "new_name": "2020 - MD - Prevalence of symptoms of anxiety and depression in patients with inflammatory bowel disease a syste",
+      "filename": "2020 - MD - Prevalence of symptoms of anxiety and depression in patients with inflammatory bowel disease a syste.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "b214c728627cd94b5194ca71e717d2018a83af3369e3ed6cbe4cb746e04a6313",
+      "old_name": "b214c728627cd94b5194ca71e717d2018a83af3369e3ed6cbe4cb746e04a6313",
+      "new_name": "2021 - al - Conceptual framework for psychosocial health management using KhoiSan health dialogues",
+      "filename": "2021 - al - Conceptual framework for psychosocial health management using KhoiSan health dialogues.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "b2b8f37f436f589bcffc3d16f1e340dd96dd4687eae8c877907e6df0b95fd3e4",
+      "old_name": "b2b8f37f436f589bcffc3d16f1e340dd96dd4687eae8c877907e6df0b95fd3e4",
+      "new_name": "2007 - Low - Khoisan Wind Hunting and Healing",
+      "filename": "2007 - Low - Khoisan Wind Hunting and Healing.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "b2c83251baf66d1dd4d6a886f94ec350a4958db0447f7b2bb1911b7e5dc9984d",
+      "old_name": "b2c83251baf66d1dd4d6a886f94ec350a4958db0447f7b2bb1911b7e5dc9984d",
+      "new_name": "2017 - Lewis - Addiction and the Brain Development Not Disease",
+      "filename": "2017 - Lewis - Addiction and the Brain Development Not Disease.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "b37eda82c60338ce2d8608f191718bf94465d938d1dc7acfea9b59676375ea42",
+      "old_name": "b37eda82c60338ce2d8608f191718bf94465d938d1dc7acfea9b59676375ea42",
+      "new_name": "2014 - Sobiecki - Psychoactive Plants A Neglected Area of Ethnobotanical Research in Southern Africa",
+      "filename": "2014 - Sobiecki - Psychoactive Plants A Neglected Area of Ethnobotanical Research in Southern Africa.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "b49551777f55419e2e02367904846330de2e4dd61961d999f91e38c280f34483",
+      "old_name": "b49551777f55419e2e02367904846330de2e4dd61961d999f91e38c280f34483",
+      "new_name": "2021 - Gericke - An acute dose-ranging evaluation of the antidepressant properties of Sceletium tortuosum Zembrin ver",
+      "filename": "2021 - Gericke - An acute dose-ranging evaluation of the antidepressant properties of Sceletium tortuosum Zembrin ver.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "b614120fce2e9a597987a21068f29f57637b2ab6d052f247acf45ca70df53f35",
+      "old_name": "b614120fce2e9a597987a21068f29f57637b2ab6d052f247acf45ca70df53f35",
+      "new_name": "2018 - Manganyi - Phylogenetic analysis and diversity of novel endophytic fungi isolated from medicinal plant Sceletiu",
+      "filename": "2018 - Manganyi - Phylogenetic analysis and diversity of novel endophytic fungi isolated from medicinal plant Sceletiu.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "bc419729c80323bfe3e09427842c90ab84c2d9521ecb49170895e21dc4382c10",
+      "old_name": "bc419729c80323bfe3e09427842c90ab84c2d9521ecb49170895e21dc4382c10",
+      "new_name": "2015 - wemyss - Exploring Zembrin Extract Derived from South African Plant Sceletium tortuosum in Targeting cAMP-dri",
+      "filename": "2015 - wemyss - Exploring Zembrin Extract Derived from South African Plant Sceletium tortuosum in Targeting cAMP-dri.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "bc8713df9f4b75f4a11a815dc3192a7572a75d7ecb9e855496499904afc52069",
+      "old_name": "bc8713df9f4b75f4a11a815dc3192a7572a75d7ecb9e855496499904afc52069",
+      "new_name": "2017 - Klak - Out of southern Africa Origin biogeography and age of the Aizooideae Aizoaceae",
+      "filename": "2017 - Klak - Out of southern Africa Origin biogeography and age of the Aizooideae Aizoaceae.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "be42e38635422e239019149812ba46185be4dc95a07afad09a3e1665cf7382fa",
+      "old_name": "be42e38635422e239019149812ba46185be4dc95a07afad09a3e1665cf7382fa",
+      "new_name": "2015 - Pickard - Alternative models of addiction",
+      "filename": "2015 - Pickard - Alternative models of addiction.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "bfb8c43b9529fcf2301a48a62a593a6e372aea5bcd8e6083acfe14c7f4b7703a",
+      "old_name": "bfb8c43b9529fcf2301a48a62a593a6e372aea5bcd8e6083acfe14c7f4b7703a",
+      "new_name": "1857 - Pappe - Florae Capensis medicae prodromus An enumeration of South African indigenous plants used as remedies",
+      "filename": "1857 - Pappe - Florae Capensis medicae prodromus An enumeration of South African indigenous plants used as remedies.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "bfbe5f046bbf2d3138d18703dbc7a30db8943722979ee93d1d139494e6f82cad",
+      "old_name": "bfbe5f046bbf2d3138d18703dbc7a30db8943722979ee93d1d139494e6f82cad",
+      "new_name": "2016 - Carpenter - The effects of Sceletium tortuosum L. N.E. Br. extract fraction in the chick anxiety-depression mode",
+      "filename": "2016 - Carpenter - The effects of Sceletium tortuosum L. N.E. Br. extract fraction in the chick anxiety-depression mode.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "cadd970e22144ef08b6bf928f89e7c02062b721c5431eb00b94d8dd00d14fd82",
+      "old_name": "cadd970e22144ef08b6bf928f89e7c02062b721c5431eb00b94d8dd00d14fd82",
+      "new_name": "2020 - Faber - Variabilities in alkaloid concentration of Sceletium tortuosum L. N.E. Br in response to different s",
+      "filename": "2020 - Faber - Variabilities in alkaloid concentration of Sceletium tortuosum L. N.E. Br in response to different s.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "cb516a3e7be4614a602d23ce8f82326d12f690795b571c63828e55885d705e25",
+      "old_name": "cb516a3e7be4614a602d23ce8f82326d12f690795b571c63828e55885d705e25",
+      "new_name": "2021 - Namba - Neuroimmune Mechanisms as Novel Treatment Targets for Substance Use Disorders and Associated Comorbi",
+      "filename": "2021 - Namba - Neuroimmune Mechanisms as Novel Treatment Targets for Substance Use Disorders and Associated Comorbi.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "ce0b4fa827cb6f0d2096b0c1d084a5c9ef732113e7a52a708a9abd94772b87bb",
+      "old_name": "ce0b4fa827cb6f0d2096b0c1d084a5c9ef732113e7a52a708a9abd94772b87bb",
+      "new_name": "2022 - Smith - First People The Lost History of the Khoisan",
+      "filename": "2022 - Smith - First People The Lost History of the Khoisan.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "cf5acbf2140efa406d9bb97dc370ebf8177e5b3435f8a8b2d51ad9ad2fc3d22c",
+      "old_name": "cf5acbf2140efa406d9bb97dc370ebf8177e5b3435f8a8b2d51ad9ad2fc3d22c",
+      "new_name": "2017 - Krstenansky - Mesembrine alkaloids - Review of their occurrence chemistry and pharmacology",
+      "filename": "2017 - Krstenansky - Mesembrine alkaloids - Review of their occurrence chemistry and pharmacology.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "d0bc7d05fd4eb5f3f9f60e3446a144d66c3748bdf1a697a9dcf876f62aecb05d",
+      "old_name": "d0bc7d05fd4eb5f3f9f60e3446a144d66c3748bdf1a697a9dcf876f62aecb05d",
+      "new_name": "2023 - Wynberg - Biopiracy Crying wolf or a lever for equity and conservation",
+      "filename": "2023 - Wynberg - Biopiracy Crying wolf or a lever for equity and conservation.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "d4cde5ccf2ca2753f864b06401654d35113fad6f2d88304e12e68c147e8234f1",
+      "old_name": "d4cde5ccf2ca2753f864b06401654d35113fad6f2d88304e12e68c147e8234f1",
+      "new_name": "2011 - Wyk - The potential of South African plants in the development of new medicinal products",
+      "filename": "2011 - Wyk - The potential of South African plants in the development of new medicinal products.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "d8b98a5de75b070c0e21dccd10537266ab1f357aa94703c25a2aed2180aa87bd",
+      "old_name": "d8b98a5de75b070c0e21dccd10537266ab1f357aa94703c25a2aed2180aa87bd",
+      "new_name": "2023 - Gericke - Sceletium tortuosum -derived mesembrine significantly contributes to the anxiolytic effect of Zembri",
+      "filename": "2023 - Gericke - Sceletium tortuosum -derived mesembrine significantly contributes to the anxiolytic effect of Zembri.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "d8bf90471ff5968cbdaefd032cbea28a776f61b6a6aedcbb879a9a1550ef0eab",
+      "old_name": "d8bf90471ff5968cbdaefd032cbea28a776f61b6a6aedcbb879a9a1550ef0eab",
+      "new_name": "2004 - O'Donnell - Antidepressant effects of inhibitors of cAMP phosphodiesterase PDE4",
+      "filename": "2004 - O'Donnell - Antidepressant effects of inhibitors of cAMP phosphodiesterase PDE4.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "d972814c6de0edb01f64552ba591723b58c1c94b5049eb7cdcafaad44a950294",
+      "old_name": "d972814c6de0edb01f64552ba591723b58c1c94b5049eb7cdcafaad44a950294",
+      "new_name": "2008 - Laird - Access and Benefit-Sharing in Practice Trends in Partnerships across Sectors",
+      "filename": "2008 - Laird - Access and Benefit-Sharing in Practice Trends in Partnerships across Sectors.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "db4d394c66ac07f9403bf3f3f94fab5591e255efd29780318a4dd2e099c13da8",
+      "old_name": "db4d394c66ac07f9403bf3f3f94fab5591e255efd29780318a4dd2e099c13da8",
+      "new_name": "2013 - Shyam - Role of Traditional and Alternative Medicine in Treatment of Ulcerative Colitis",
+      "filename": "2013 - Shyam - Role of Traditional and Alternative Medicine in Treatment of Ulcerative Colitis.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "db69936e2f5c7e3b66a881fb5ac00cae10975c3c61276519059a2d427676464e",
+      "old_name": "db69936e2f5c7e3b66a881fb5ac00cae10975c3c61276519059a2d427676464e",
+      "new_name": "2017 - Khan - Quantification of mesembrine and mesembrenone in mouse plasma using UHPLCQToFMS Application to a pha",
+      "filename": "2017 - Khan - Quantification of mesembrine and mesembrenone in mouse plasma using UHPLCQToFMS Application to a pha.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "de723d79100a721e873d2f375546623d0a3f312322f27aec4597d5b45da78125",
+      "old_name": "de723d79100a721e873d2f375546623d0a3f312322f27aec4597d5b45da78125",
+      "new_name": "2011 - Harvey - Pharmacological actions of the South African medicinal and functional food plant Sceletium tortuosum",
+      "filename": "2011 - Harvey - Pharmacological actions of the South African medicinal and functional food plant Sceletium tortuosum.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "deb6d1258cd8fa01876f56d9f7f3651c11495b6bbb40637d05760f72101a3361",
+      "old_name": "deb6d1258cd8fa01876f56d9f7f3651c11495b6bbb40637d05760f72101a3361",
+      "new_name": "2020 - Said - Antidepressant potential of Mesembryanthemum cordifolium roots assisted by metabolomic analysis",
+      "filename": "2020 - Said - Antidepressant potential of Mesembryanthemum cordifolium roots assisted by metabolomic analysis.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "e0362794b64867f7e3e1253c308162c05d7b3216e46255f3b0805b4bc205ed3f",
+      "old_name": "e0362794b64867f7e3e1253c308162c05d7b3216e46255f3b0805b4bc205ed3f",
+      "new_name": "2008 - Spina - PDE4 inhibitors current status",
+      "filename": "2008 - Spina - PDE4 inhibitors current status.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "e44ac75707f5203e115751e4de43d8cfe55175a32264f8ab3069d72f41753654",
+      "old_name": "e44ac75707f5203e115751e4de43d8cfe55175a32264f8ab3069d72f41753654",
+      "new_name": "2025 - Lepule - Neuroprotective and neurorestorative properties of Mesembryanthemum tortuosum in a Parkinsons diseas",
+      "filename": "2025 - Lepule - Neuroprotective and neurorestorative properties of Mesembryanthemum tortuosum in a Parkinsons diseas.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "e716f959056103413d531a091b61e1dcd8ac5186536186ec2687f8ac6f8dc4a2",
+      "old_name": "e716f959056103413d531a091b61e1dcd8ac5186536186ec2687f8ac6f8dc4a2",
+      "new_name": "2022 - Jun - A network pharmacology-based approach to explore the therapeutic potential of Sceletium tortuosum in",
+      "filename": "2022 - Jun - A network pharmacology-based approach to explore the therapeutic potential of Sceletium tortuosum in.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "e75fc50c660d6f95ec3643553e68384ad7dfbf85cb060a43d399b49e82cb1239",
+      "old_name": "e75fc50c660d6f95ec3643553e68384ad7dfbf85cb060a43d399b49e82cb1239",
+      "new_name": "2003 - Smet - Some ethnopharmacological notes on African hallucinogens",
+      "filename": "2003 - Smet - Some ethnopharmacological notes on African hallucinogens.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "e7702d64ac2b8ac545ff079f251349c5aa6f21e709e0ed2afb962887b4ca214e",
+      "old_name": "e7702d64ac2b8ac545ff079f251349c5aa6f21e709e0ed2afb962887b4ca214e",
+      "new_name": "2018 - Dimpfel - Effect of Zembrin and four of its alkaloid constituents on electric excitability of the rat hippocam",
+      "filename": "2018 - Dimpfel - Effect of Zembrin and four of its alkaloid constituents on electric excitability of the rat hippocam.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "e9612cff545f5f9a8b656e6879a2f33442fcb82250aac866073061da63a95c76",
+      "old_name": "e9612cff545f5f9a8b656e6879a2f33442fcb82250aac866073061da63a95c76",
+      "new_name": "2008 - Wyk - A broad review of commercially important southern African medicinal plants",
+      "filename": "2008 - Wyk - A broad review of commercially important southern African medicinal plants.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "eea280366246aa9d8fdd4e17424423095c5f5c04e0545f8831b9003ca4543f53",
+      "old_name": "eea280366246aa9d8fdd4e17424423095c5f5c04e0545f8831b9003ca4543f53",
+      "new_name": "2019 - Manganyi - Antibacterial activity of endophytic fungi isolated from Sceletium tortuosum L. Kougoed",
+      "filename": "2019 - Manganyi - Antibacterial activity of endophytic fungi isolated from Sceletium tortuosum L. Kougoed.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "f420943d9704a1041abd37cf43f4c35abc25c2f8189a13144a5aa492fa511a64",
+      "old_name": "f420943d9704a1041abd37cf43f4c35abc25c2f8189a13144a5aa492fa511a64",
+      "new_name": "2013 - Torregrossa - Learning to forget manipulating extinction and reconsolidation processes to treat addiction",
+      "filename": "2013 - Torregrossa - Learning to forget manipulating extinction and reconsolidation processes to treat addiction.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "f70332719cb67a1bc714e72069c78b7141aa97a981cd0efe6bc8a5e307760e33",
+      "old_name": "f70332719cb67a1bc714e72069c78b7141aa97a981cd0efe6bc8a5e307760e33",
+      "new_name": "2016 - Kapewangolo - Sceletium tortuosum demonstrates in vitro anti-HIV and free radical scavenging activity",
+      "filename": "2016 - Kapewangolo - Sceletium tortuosum demonstrates in vitro anti-HIV and free radical scavenging activity.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "f8e831118a9396ccf5ec9c87023afe525dd230b7a785dc84ef49edda3a91f540",
+      "old_name": "f8e831118a9396ccf5ec9c87023afe525dd230b7a785dc84ef49edda3a91f540",
+      "new_name": "2011 - Shikanga - In Vitro Permeation of Mesembrine Alkaloids from Sceletium tortuosum across Porcine Buccal Sublingua",
+      "filename": "2011 - Shikanga - In Vitro Permeation of Mesembrine Alkaloids from Sceletium tortuosum across Porcine Buccal Sublingua.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "faf8cf3f671bdfa8d946ce8f6229731f3cc5575d0cda13257c372e08ac249197",
+      "old_name": "faf8cf3f671bdfa8d946ce8f6229731f3cc5575d0cda13257c372e08ac249197",
+      "new_name": "2007 - Martorell - Ezcurra - The narrow-leaf syndrome a functional and evolutionary approach to the form of f",
+      "filename": "2007 - Martorell - Ezcurra - The narrow-leaf syndrome a functional and evolutionary approach to the form of f.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "fb63099585c699cd09b50bf8ac493e77bd8c38ea5eead585bf09a25335de5446",
+      "old_name": "fb63099585c699cd09b50bf8ac493e77bd8c38ea5eead585bf09a25335de5446",
+      "new_name": "2010 - Patnala - HPLC Analysis of Mesembrine-Type Alkaloids in Sceletium Plant Material Used as An African Traditional Medicine",
+      "filename": "2010 - Patnala - HPLC Analysis of Mesembrine-Type Alkaloids in Sceletium Plant Material Used as An African Traditional Medicine.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "fbf119b12f87bb39528c6ee4c9f395fc67096a2e82cbce8b6fb91e1a10b0c917",
+      "old_name": "fbf119b12f87bb39528c6ee4c9f395fc67096a2e82cbce8b6fb91e1a10b0c917",
+      "new_name": "2018 - Gericke - SCELETIUM EXTRACT AND USES THEREOF - EP 2408460 B1",
+      "filename": "2018 - Gericke - SCELETIUM EXTRACT AND USES THEREOF - EP 2408460 B1.pdf",
+      "status": "rename",
+      "note": ""
+    },
+    {
+      "doc_id": "ff12b62b0b485e9e9b3d41d1ebeea36c640574e9f6ad21aa52afb176ae4f27ae",
+      "old_name": "ff12b62b0b485e9e9b3d41d1ebeea36c640574e9f6ad21aa52afb176ae4f27ae",
+      "new_name": "2020 - Maphanga - Screening selected medicinal plants for potential anxiolytic activity using an in vivo zebrafish mod",
+      "filename": "2020 - Maphanga - Screening selected medicinal plants for potential anxiolytic activity using an in vivo zebrafish mod.pdf",
+      "status": "rename",
+      "note": ""
+    }
+  ]
+}

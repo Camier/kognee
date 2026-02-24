@@ -1,0 +1,909 @@
+{
+  "generated_at": "2026-02-14T13:28:40Z",
+  "extractions_root": "driftlayra/backend/data/extractions",
+  "entries": [
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_170630_49a4f0a6_1970_-_Schultes_-_The_Botanical_and_Chemical_Distribution_of",
+      "destination_dir": "driftlayra/backend/data/extractions/6d49903670e540f3696aeafb7052b713c6263889f8ea0240742d20ec7961daf5",
+      "doc_id": "6d49903670e540f3696aeafb7052b713c6263889f8ea0240742d20ec7961daf5",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_170630_af665f27_1857_-_Pappe_-_Florae_Capensis_medicae_prodromus_An_enumerat",
+      "destination_dir": "driftlayra/backend/data/extractions/bfb8c43b9529fcf2301a48a62a593a6e372aea5bcd8e6083acfe14c7f4b7703a",
+      "doc_id": "bfb8c43b9529fcf2301a48a62a593a6e372aea5bcd8e6083acfe14c7f4b7703a",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_170728_9279ee63_1977_-_Capps_-_Sceletium_alkaloids_Part_7_Structure_and_abso",
+      "destination_dir": "driftlayra/backend/data/extractions/729c0735dac33f261702afba004c6c1af012a6c4d27bac15d4f0e5f584c148d6",
+      "doc_id": "729c0735dac33f261702afba004c6c1af012a6c4d27bac15d4f0e5f584c148d6",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_170816_d134f009_1998_-_al._-_Depression_in_Parkinsons_disease_an_EEG_frequen",
+      "destination_dir": "driftlayra/backend/data/extractions/75e18c76585aa3115d76090a7f0907701b0eac1e4a4a6d95f11913d3562a208f",
+      "doc_id": "75e18c76585aa3115d76090a7f0907701b0eac1e4a4a6d95f11913d3562a208f",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_170848_e2655565_2003_-_Smet_-_Some_ethnopharmacological_notes_on_African_hal",
+      "destination_dir": "driftlayra/backend/data/extractions/e75fc50c660d6f95ec3643553e68384ad7dfbf85cb060a43d399b49e82cb1239",
+      "doc_id": "e75fc50c660d6f95ec3643553e68384ad7dfbf85cb060a43d399b49e82cb1239",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_170918_4b141526_2004_-_O'Donnell_-_Antidepressant_effects_of_inhibitors_of_c",
+      "destination_dir": "driftlayra/backend/data/extractions/d8bf90471ff5968cbdaefd032cbea28a776f61b6a6aedcbb879a9a1550ef0eab",
+      "doc_id": "d8bf90471ff5968cbdaefd032cbea28a776f61b6a6aedcbb879a9a1550ef0eab",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_171000_6f65caca_2004_-_World_Bank_-_Indigenous_knowledge_local_pathways_to_g",
+      "destination_dir": "driftlayra/backend/data/extractions/2551ef7c32c3305276e5c566a22fb12200c8187ec3e9d48a6a8359b4dca79f42",
+      "doc_id": "2551ef7c32c3305276e5c566a22fb12200c8187ec3e9d48a6a8359b4dca79f42",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_171010_dd96f99f_2005_-_Digby_-_Self-Medication_and_the_Trade_in_Medicine_wit",
+      "destination_dir": "driftlayra/backend/data/extractions/6936d07003e4749dfe04caca9911537528b3235c10770fe874e5a20d24c88f2f",
+      "doc_id": "6936d07003e4749dfe04caca9911537528b3235c10770fe874e5a20d24c88f2f",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_171047_7f6517ab_2007_-_Jin_-_Amaryllidaceae_and_Sceletium_alkaloids",
+      "destination_dir": "driftlayra/backend/data/extractions/6db0a2edff1393d0727031233857daeb557e3e5a6b9144d54c4949e639f60a7b",
+      "doc_id": "6db0a2edff1393d0727031233857daeb557e3e5a6b9144d54c4949e639f60a7b",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_171312_5dae5f2e_2007_-_Low_-_Different_Histories_of_Buchu_Euro-American_Appr",
+      "destination_dir": "driftlayra/backend/data/extractions/a337d4ae0102195d819737bdba60b3bd47e6741fb47a8075307e7c6ffe9cf55f",
+      "doc_id": "a337d4ae0102195d819737bdba60b3bd47e6741fb47a8075307e7c6ffe9cf55f",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_171354_82e26a32_2007_-_Low_-_Khoisan_Wind_Hunting_and_Healing",
+      "destination_dir": "driftlayra/backend/data/extractions/b2b8f37f436f589bcffc3d16f1e340dd96dd4687eae8c877907e6df0b95fd3e4",
+      "doc_id": "b2b8f37f436f589bcffc3d16f1e340dd96dd4687eae8c877907e6df0b95fd3e4",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_171430_13b62c92_2007_-_Martorell_-_Ezcurra_-_The_narrow-leaf_syndrome_a_func",
+      "destination_dir": "driftlayra/backend/data/extractions/faf8cf3f671bdfa8d946ce8f6229731f3cc5575d0cda13257c372e08ac249197",
+      "doc_id": "faf8cf3f671bdfa8d946ce8f6229731f3cc5575d0cda13257c372e08ac249197",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_171507_9336cc60_2007_-_Stafford_-_Monoamine_oxidase_inhibition_by_southern_A",
+      "destination_dir": "driftlayra/backend/data/extractions/0c02c901066f553ff48cbb0a6d75952358157d7eaea27ad992e46c93343d2681",
+      "doc_id": "0c02c901066f553ff48cbb0a6d75952358157d7eaea27ad992e46c93343d2681",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_171629_97b0222d_2008_-_Gericke_-_Sceletium_a_review_update",
+      "destination_dir": "driftlayra/backend/data/extractions/5c6b070af8a80c43dc69787f252de588ef185830e89019b39228a26185a4f3d9",
+      "doc_id": "5c6b070af8a80c43dc69787f252de588ef185830e89019b39228a26185a4f3d9",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_171659_0b61858b_2008_-_Laird_-_Access_and_Benefit-Sharing_in_Practice_Trends",
+      "destination_dir": "driftlayra/backend/data/extractions/d972814c6de0edb01f64552ba591723b58c1c94b5049eb7cdcafaad44a950294",
+      "doc_id": "d972814c6de0edb01f64552ba591723b58c1c94b5049eb7cdcafaad44a950294",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_171809_f03cf324_2008_-_Rothman_-_Dopamineserotonin_releasers_as_medications_",
+      "destination_dir": "driftlayra/backend/data/extractions/5fa6981c5c42338b0b4f5f40d8f44776c6ff36a33bd681531ce71f1660400a10",
+      "doc_id": "5fa6981c5c42338b0b4f5f40d8f44776c6ff36a33bd681531ce71f1660400a10",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_171908_f145d84e_2008_-_Spina_-_PDE4_inhibitors_current_status",
+      "destination_dir": "driftlayra/backend/data/extractions/e0362794b64867f7e3e1253c308162c05d7b3216e46255f3b0805b4bc205ed3f",
+      "doc_id": "e0362794b64867f7e3e1253c308162c05d7b3216e46255f3b0805b4bc205ed3f",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_171910_147b479a_2008_-_Stafford_-_Review_on_plants_with_CNS-effects_used_in_",
+      "destination_dir": "driftlayra/backend/data/extractions/5562327d819b283f625b99f98ffe46426958028187613d38782823c76b689d5b",
+      "doc_id": "5562327d819b283f625b99f98ffe46426958028187613d38782823c76b689d5b",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_171956_bee02edf_2008_-_Wyk_-_A_broad_review_of_commercially_important_southe",
+      "destination_dir": "driftlayra/backend/data/extractions/e9612cff545f5f9a8b656e6879a2f33442fcb82250aac866073061da63a95c76",
+      "doc_id": "e9612cff545f5f9a8b656e6879a2f33442fcb82250aac866073061da63a95c76",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_172025_a3c568d0_2008_-_Wyk_-_A_review_of_Khoi-San_and_Cape_Dutch_medical_eth",
+      "destination_dir": "driftlayra/backend/data/extractions/21f3e26cfc33e27f1879c4df4a5e333b80db7764de71ce2112b15e720e3d066d",
+      "doc_id": "21f3e26cfc33e27f1879c4df4a5e333b80db7764de71ce2112b15e720e3d066d",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_172055_b814286e_2009_-_Morris_-_Morris_Duretto_101_Aizoaceae_version_20091_F",
+      "destination_dir": "driftlayra/backend/data/extractions/0f7b5a269984e9d6fec84b55eff0732e206e587299c4cbbd32a475902b356c1a",
+      "doc_id": "0f7b5a269984e9d6fec84b55eff0732e206e587299c4cbbd32a475902b356c1a",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_172113_b6936e62_2010_-_Li_-_Phosphodiesterase-4D_Knock-Out_and_RNA_Interfere",
+      "destination_dir": "driftlayra/backend/data/extractions/9fbdb22ab94e8d5a48b084db9f4293be9dfc201b52f612e072dd7cdf2007dc7d",
+      "doc_id": "9fbdb22ab94e8d5a48b084db9f4293be9dfc201b52f612e072dd7cdf2007dc7d",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_172151_7782e4a0_2010_-_Patnala_-_HPLC_Analysis_of_Mesembrine-Type_Alkaloids_",
+      "destination_dir": "driftlayra/backend/data/extractions/fb63099585c699cd09b50bf8ac493e77bd8c38ea5eead585bf09a25335de5446",
+      "doc_id": "fb63099585c699cd09b50bf8ac493e77bd8c38ea5eead585bf09a25335de5446",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_172243_2d6f26c2_2011_-_Harvey_-_Pharmacological_actions_of_the_South_African",
+      "destination_dir": "driftlayra/backend/data/extractions/de723d79100a721e873d2f375546623d0a3f312322f27aec4597d5b45da78125",
+      "doc_id": "de723d79100a721e873d2f375546623d0a3f312322f27aec4597d5b45da78125",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_172305_724f2757_2011_-_Leonti_-_The_future_is_written_Impact_of_scripts_on_t",
+      "destination_dir": "driftlayra/backend/data/extractions/57592faf6d7c193945b54872e1eaa321680b95918edb2c6c249d69eb7246a5cc",
+      "doc_id": "57592faf6d7c193945b54872e1eaa321680b95918edb2c6c249d69eb7246a5cc",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_172349_cacaa9bf_2011_-_Shikanga_-_In_Vitro_Permeation_of_Mesembrine_Alkaloid",
+      "destination_dir": "driftlayra/backend/data/extractions/f8e831118a9396ccf5ec9c87023afe525dd230b7a785dc84ef49edda3a91f540",
+      "doc_id": "f8e831118a9396ccf5ec9c87023afe525dd230b7a785dc84ef49edda3a91f540",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_172426_b7efd0ba_2011_-_Smith_-_The_effects_of_Sceletium_tortuosum_in_an_in_v",
+      "destination_dir": "driftlayra/backend/data/extractions/1d3624f7b2942e4f735c351d42e4ae841061bb35485a5d9e1b4514ac2e67fa30",
+      "doc_id": "1d3624f7b2942e4f735c351d42e4ae841061bb35485a5d9e1b4514ac2e67fa30",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_172514_87f452df_2011_-_Spina_-_PDE4-inhibitors_A_novel_targeted_therapy_for_",
+      "destination_dir": "driftlayra/backend/data/extractions/9e32c903a26b045ee27b2d80e7feb779e01d8733991a579c3a34d3dacc56aaba",
+      "doc_id": "9e32c903a26b045ee27b2d80e7feb779e01d8733991a579c3a34d3dacc56aaba",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_172518_2fd008f7_2011_-_Wyk_-_The_potential_of_South_African_plants_in_the_de",
+      "destination_dir": "driftlayra/backend/data/extractions/d4cde5ccf2ca2753f864b06401654d35113fad6f2d88304e12e68c147e8234f1",
+      "doc_id": "d4cde5ccf2ca2753f864b06401654d35113fad6f2d88304e12e68c147e8234f1",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_172612_2a2ee321_2012_-_Shikanga_-_The_chemotypic_variation_of_Sceletium_tort",
+      "destination_dir": "driftlayra/backend/data/extractions/a3231e297581c6fe3c29b37b8b4fb4da0ce91bbb6e508ce82d833270ba7e0f9b",
+      "doc_id": "a3231e297581c6fe3c29b37b8b4fb4da0ce91bbb6e508ce82d833270ba7e0f9b",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_172617_e1778b48_2012_-_Wen_-_The_phosphodiesterase-4_PDE4_inhibitor_rolipram",
+      "destination_dir": "driftlayra/backend/data/extractions/4a45e73b9efc19ab224fcc38d3caed60e325c507a9411c1031da82bb5b029a49",
+      "doc_id": "4a45e73b9efc19ab224fcc38d3caed60e325c507a9411c1031da82bb5b029a49",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_172653_43b7a78e_2013_-_Gericke_-_A_Randomized_Double-Blind_Parallel-Group_Pl",
+      "destination_dir": "driftlayra/backend/data/extractions/88c3629a602a504e89923412790ef8bdea213cbd7d2375c77fa262008b4b6b0e",
+      "doc_id": "88c3629a602a504e89923412790ef8bdea213cbd7d2375c77fa262008b4b6b0e",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_172727_94ec80fc_2013_-_Patnala_-_Chemotaxonomic_studies_of_mesembrine-type_a",
+      "destination_dir": "driftlayra/backend/data/extractions/5bd339a934f5ec76920233ea523ef890b41c224522204d7d55e4424c65aea4b3",
+      "doc_id": "5bd339a934f5ec76920233ea523ef890b41c224522204d7d55e4424c65aea4b3",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_172730_f860d812_2013_-_Shyam_-_Role_of_Traditional_and_Alternative_Medicine_",
+      "destination_dir": "driftlayra/backend/data/extractions/db4d394c66ac07f9403bf3f3f94fab5591e255efd29780318a4dd2e099c13da8",
+      "doc_id": "db4d394c66ac07f9403bf3f3f94fab5591e255efd29780318a4dd2e099c13da8",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_172758_eb093db3_2013_-_Street_-_Commercially_Important_Medicinal_Plants_of_S",
+      "destination_dir": "driftlayra/backend/data/extractions/476a83db485c154d92dab06865754e6a53dfa3cc85c93bfb4075f948a1a4403c",
+      "doc_id": "476a83db485c154d92dab06865754e6a53dfa3cc85c93bfb4075f948a1a4403c",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_172801_92d917af_2013_-_Terburg_-_Acute_Effects_of_Sceletium_tortuosum_Zembri",
+      "destination_dir": "driftlayra/backend/data/extractions/5b84b472f8f855e4c510c7ee874bbc73d75984ba76cde2c4f99bd05c36dbbb11",
+      "doc_id": "5b84b472f8f855e4c510c7ee874bbc73d75984ba76cde2c4f99bd05c36dbbb11",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_172839_8d625fda_2013_-_Torregrossa_-_Learning_to_forget_manipulating_extinct",
+      "destination_dir": "driftlayra/backend/data/extractions/f420943d9704a1041abd37cf43f4c35abc25c2f8189a13144a5aa492fa511a64",
+      "doc_id": "f420943d9704a1041abd37cf43f4c35abc25c2f8189a13144a5aa492fa511a64",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_172842_a839b5bc_2014_-_Dimpfel_-_Electropharmacogram_of_Sceletium_tortuosum_",
+      "destination_dir": "driftlayra/backend/data/extractions/26feab2940f1f1ca9e3cba38c0465fc9a00f7f763da7ded901803bfed9fbe943",
+      "doc_id": "26feab2940f1f1ca9e3cba38c0465fc9a00f7f763da7ded901803bfed9fbe943",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_172924_669e9d46_2014_-_Eiden_-_VMAT2_a_dynamic_regulator_of_brain_monoaminer",
+      "destination_dir": "driftlayra/backend/data/extractions/ad0bb8f13a3e6ddfbcaf3c175688681502b8b27b3b99a59664de3415e1a8a81a",
+      "doc_id": "ad0bb8f13a3e6ddfbcaf3c175688681502b8b27b3b99a59664de3415e1a8a81a",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_172948_f3b29e99_2014_-_Loria_-_Effects_of_Sceletium_tortuosum_in_rats",
+      "destination_dir": "driftlayra/backend/data/extractions/951bea7d5e7c6bc8a86e445d305150c3593d444cf021b4557689d903a546426b",
+      "doc_id": "951bea7d5e7c6bc8a86e445d305150c3593d444cf021b4557689d903a546426b",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_173012_c7ef6f67_2014_-_Maurer_-_GC-MS_LC-MSn_LC-high_resolution-MSn_and_NMR_",
+      "destination_dir": "driftlayra/backend/data/extractions/921658649e2c4a0077513b2e092761900df42797bed4798d8aff88f1ef071b9c",
+      "doc_id": "921658649e2c4a0077513b2e092761900df42797bed4798d8aff88f1ef071b9c",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_173029_9036332d_2014_-_Medicine_-_Proof_of_Concept_Randomized_Controlled_Stu",
+      "destination_dir": "driftlayra/backend/data/extractions/62393cb3428c3b722c1f88bf89ed2f17df4d54f17ac6260cf192353363687cf1",
+      "doc_id": "62393cb3428c3b722c1f88bf89ed2f17df4d54f17ac6260cf192353363687cf1",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_173110_596cbe71_2014_-_Murbach_-_A_toxicological_safety_assessment_of_a_stan",
+      "destination_dir": "driftlayra/backend/data/extractions/4df81e0c37abbba949c86f5e57a7cd1541b6e86d8ef835ac59d2950b408b4f7f",
+      "doc_id": "4df81e0c37abbba949c86f5e57a7cd1541b6e86d8ef835ac59d2950b408b4f7f",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_173115_e4ed0db8_2014_-_Naoi_-_Modulation_of_monoamine_oxidase_MAO_expression",
+      "destination_dir": "driftlayra/backend/data/extractions/603c4e536952d737cd7b84008a9dfac1c2d2a8414117b6ae441f4a359c15f033",
+      "doc_id": "603c4e536952d737cd7b84008a9dfac1c2d2a8414117b6ae441f4a359c15f033",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_173220_215c53af_2014_-_Schell_-_Sceletium_tortuosum_and_Mesembrine_A_Potenti",
+      "destination_dir": "driftlayra/backend/data/extractions/467783dd698afc87114c37f9873084c3b8b4d2191d85c1f2d81342f7bc79934d",
+      "doc_id": "467783dd698afc87114c37f9873084c3b8b4d2191d85c1f2d81342f7bc79934d",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_173242_c4f9c082_2014_-_Sobiecki_-_Psychoactive_Plants_A_Neglected_Area_of_Et",
+      "destination_dir": "driftlayra/backend/data/extractions/b37eda82c60338ce2d8608f191718bf94465d938d1dc7acfea9b59676375ea42",
+      "doc_id": "b37eda82c60338ce2d8608f191718bf94465d938d1dc7acfea9b59676375ea42",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_173329_e1b722ee_2014_-_Valente_-_Correlates_of_hyperdiversity_in_southern_Af",
+      "destination_dir": "driftlayra/backend/data/extractions/051918b831a384fa29d5fdc18a97d90c777ab765235fe213066cc6092f908732",
+      "doc_id": "051918b831a384fa29d5fdc18a97d90c777ab765235fe213066cc6092f908732",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_173411_afeda1bc_2015_-_Pickard_-_Alternative_models_of_addiction",
+      "destination_dir": "driftlayra/backend/data/extractions/be42e38635422e239019149812ba46185be4dc95a07afad09a3e1665cf7382fa",
+      "doc_id": "be42e38635422e239019149812ba46185be4dc95a07afad09a3e1665cf7382fa",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_173435_6f498308_2015_-_Schifano_-_Novel_psychoactive_substances_of_interest_",
+      "destination_dir": "driftlayra/backend/data/extractions/20d0f18bf40fcbab8fa46c0fa1b40211049e179a3fc1bfb18602ce8015ec2e5f",
+      "doc_id": "20d0f18bf40fcbab8fa46c0fa1b40211049e179a3fc1bfb18602ce8015ec2e5f",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_173517_fa112b32_2015_-_wemyss_-_Exploring_Zembrin_Extract_Derived_from_South",
+      "destination_dir": "driftlayra/backend/data/extractions/bc419729c80323bfe3e09427842c90ab84c2d9521ecb49170895e21dc4382c10",
+      "doc_id": "bc419729c80323bfe3e09427842c90ab84c2d9521ecb49170895e21dc4382c10",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_173553_7287cb64_2016_-_Carpenter_-_The_effects_of_Sceletium_tortuosum_L._N.E",
+      "destination_dir": "driftlayra/backend/data/extractions/bfbe5f046bbf2d3138d18703dbc7a30db8943722979ee93d1d139494e6f82cad",
+      "doc_id": "bfbe5f046bbf2d3138d18703dbc7a30db8943722979ee93d1d139494e6f82cad",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_173619_7465177c_2016_-_Coetzee_-_High-mesembrine_Sceletium_extract_Trimesemi",
+      "destination_dir": "driftlayra/backend/data/extractions/8f553fb846eaa975e1e09e0a83ac592c3a24f11e20ba44e4635f02e5ed3c9427",
+      "doc_id": "8f553fb846eaa975e1e09e0a83ac592c3a24f11e20ba44e4635f02e5ed3c9427",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_173634_fd08ccd1_2016_-_Fajemiroye_-_Treatment_of_anxiety_and_depression_medi",
+      "destination_dir": "driftlayra/backend/data/extractions/2bd70ab446d0c5461f3feee6738e4dc29c84ca3d20e85b26822ac61609eefaf2",
+      "doc_id": "2bd70ab446d0c5461f3feee6738e4dc29c84ca3d20e85b26822ac61609eefaf2",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_173649_8cf439d3_2016_-_Kapewangolo_-_Sceletium_tortuosum_demonstrates_in_vit",
+      "destination_dir": "driftlayra/backend/data/extractions/f70332719cb67a1bc714e72069c78b7141aa97a981cd0efe6bc8a5e307760e33",
+      "doc_id": "f70332719cb67a1bc714e72069c78b7141aa97a981cd0efe6bc8a5e307760e33",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_173714_c403282f_2016_-_Liu_-_Phosphodiesterase_4_inhibitors_and_drugs_of_abu",
+      "destination_dir": "driftlayra/backend/data/extractions/946ecafb651b0489de97bcd250d7e2b2be78548676637e773a16433a4fa37a2d",
+      "doc_id": "946ecafb651b0489de97bcd250d7e2b2be78548676637e773a16433a4fa37a2d",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_173748_0c6b4863_2016_-_Morris_-_Royal_pharmaceuticals_Bioprospecting_rights_",
+      "destination_dir": "driftlayra/backend/data/extractions/005cc0ba0b8cdea3d7e75f2bd73d57a0b22ef6fbd6219c25780302988a1712c0",
+      "doc_id": "005cc0ba0b8cdea3d7e75f2bd73d57a0b22ef6fbd6219c25780302988a1712c0",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_173801_2c0a566a_2017_-_Bolger_-_The_PDE4_cAMP-Specific_Phosphodiesterases_Ta",
+      "destination_dir": "driftlayra/backend/data/extractions/2d78076333191bda346b23c6db3ec086d875bc4de37bca55597c3d5dbbfe9940",
+      "doc_id": "2d78076333191bda346b23c6db3ec086d875bc4de37bca55597c3d5dbbfe9940",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_173837_f038ae3f_2017_-_Khan_-_Quantification_of_mesembrine_and_mesembrenone_",
+      "destination_dir": "driftlayra/backend/data/extractions/db69936e2f5c7e3b66a881fb5ac00cae10975c3c61276519059a2d427676464e",
+      "doc_id": "db69936e2f5c7e3b66a881fb5ac00cae10975c3c61276519059a2d427676464e",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_173849_87ca355d_2017_-_Klak_-_Out_of_southern_Africa_Origin_biogeography_and",
+      "destination_dir": "driftlayra/backend/data/extractions/bc8713df9f4b75f4a11a815dc3192a7572a75d7ecb9e855496499904afc52069",
+      "doc_id": "bc8713df9f4b75f4a11a815dc3192a7572a75d7ecb9e855496499904afc52069",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_173914_529ea064_2017_-_Krstenansky_-_Mesembrine_alkaloids_-_Review_of_their_",
+      "destination_dir": "driftlayra/backend/data/extractions/cf5acbf2140efa406d9bb97dc370ebf8177e5b3435f8a8b2d51ad9ad2fc3d22c",
+      "doc_id": "cf5acbf2140efa406d9bb97dc370ebf8177e5b3435f8a8b2d51ad9ad2fc3d22c",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_174002_922dba9c_2017_-_Lewis_-_Addiction_and_the_Brain_Development_Not_Disea",
+      "destination_dir": "driftlayra/backend/data/extractions/b2c83251baf66d1dd4d6a886f94ec350a4958db0447f7b2bb1911b7e5dc9984d",
+      "doc_id": "b2c83251baf66d1dd4d6a886f94ec350a4958db0447f7b2bb1911b7e5dc9984d",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_174030_cdd880ea_2017_-_Patnala_-_Sceletium_Plant_Species_Alkaloidal_Componen",
+      "destination_dir": "driftlayra/backend/data/extractions/6eefae41c70932775ef4bfd275f1e71b520927ac8f15e5b85526b6e16529d4f1",
+      "doc_id": "6eefae41c70932775ef4bfd275f1e71b520927ac8f15e5b85526b6e16529d4f1",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_174038_c7ffcc8f_2018_-_Bennett_-_Immunomodulatory_effects_of_Sceletium_tortu",
+      "destination_dir": "driftlayra/backend/data/extractions/80e0d273288af7f8b8747a050c40a9f4dadea6d8622210d259688d928c752eaf",
+      "doc_id": "80e0d273288af7f8b8747a050c40a9f4dadea6d8622210d259688d928c752eaf",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_174118_da7d5417_2018_-_Bennett_-_Sceletium_tortuosum_may_delay_chronic_disea",
+      "destination_dir": "driftlayra/backend/data/extractions/acbdb9b99b36827b85fe51c4c31f5cc80d6f75d08aa09d556f5d65c13b0edff1",
+      "doc_id": "acbdb9b99b36827b85fe51c4c31f5cc80d6f75d08aa09d556f5d65c13b0edff1",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_174130_2eab9403_2018_-_Dimpfel_-_Effect_of_Zembrin_and_four_of_its_alkaloid_",
+      "destination_dir": "driftlayra/backend/data/extractions/e7702d64ac2b8ac545ff079f251349c5aa6f21e709e0ed2afb962887b4ca214e",
+      "doc_id": "e7702d64ac2b8ac545ff079f251349c5aa6f21e709e0ed2afb962887b4ca214e",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_174155_24c986fd_2018_-_Gericke_-_Kabbos_Kwain_The_Past_Present_and_Possible_",
+      "destination_dir": "driftlayra/backend/data/extractions/0eab825fec026aa6ab17b321e598be2a2e020e6948829f6c62def167f8880967",
+      "doc_id": "0eab825fec026aa6ab17b321e598be2a2e020e6948829f6c62def167f8880967",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_174206_b292d63c_2018_-_Gericke_-_SCELETIUM_EXTRACT_AND_USES_THEREOF_-_EP_240",
+      "destination_dir": "driftlayra/backend/data/extractions/fbf119b12f87bb39528c6ee4c9f395fc67096a2e82cbce8b6fb91e1a10b0c917",
+      "doc_id": "fbf119b12f87bb39528c6ee4c9f395fc67096a2e82cbce8b6fb91e1a10b0c917",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_174237_3b3f04d5_2018_-_Manganyi_-_Phylogenetic_analysis_and_diversity_of_nov",
+      "destination_dir": "driftlayra/backend/data/extractions/b614120fce2e9a597987a21068f29f57637b2ab6d052f247acf45ca70df53f35",
+      "doc_id": "b614120fce2e9a597987a21068f29f57637b2ab6d052f247acf45ca70df53f35",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_174254_924b7909_2018_-_Nordling_-_How_decolonization_could_reshape_South_Afr",
+      "destination_dir": "driftlayra/backend/data/extractions/2fd18cfd61b7a161327d0af92ec81f4197ff2565529d42b90d1d3439838878df",
+      "doc_id": "2fd18cfd61b7a161327d0af92ec81f4197ff2565529d42b90d1d3439838878df",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_174318_9ce75a6c_2018_-_Sandasi_-_Non-destructive_quality_assessment_of_herba",
+      "destination_dir": "driftlayra/backend/data/extractions/77af0ae5e700e4295595bb6fca83538dc2cc34c72c39997eff2835861d2e24ea",
+      "doc_id": "77af0ae5e700e4295595bb6fca83538dc2cc34c72c39997eff2835861d2e24ea",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_174320_4f93b46b_2018_-_Veale_-_NMR_structural_elucidation_of_channaine_an_un",
+      "destination_dir": "driftlayra/backend/data/extractions/9ff858c569e2c9eba13c75691501254f5d1b40efd3f0e2bc1aec99aa82a9cd40",
+      "doc_id": "9ff858c569e2c9eba13c75691501254f5d1b40efd3f0e2bc1aec99aa82a9cd40",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_174350_d2753009_2018_-_Volkow_-_Neurobiology_of_addiction_a_neurocircuitry_a",
+      "destination_dir": "driftlayra/backend/data/extractions/8718d1412b12479293af4793a54dac41d06fdf67f55eac6276259594a243e825",
+      "doc_id": "8718d1412b12479293af4793a54dac41d06fdf67f55eac6276259594a243e825",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_174356_acc2867f_2018_-_Zhao_-_1H-NMR_and_UPLC-MS_metabolomics_Functional_too",
+      "destination_dir": "driftlayra/backend/data/extractions/6f48b2bdbd11f5fb1acb9293e07230d88ed5f65f77cb357b86113eb1f60b5b70",
+      "doc_id": "6f48b2bdbd11f5fb1acb9293e07230d88ed5f65f77cb357b86113eb1f60b5b70",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_174439_92bb59a5_2019_-_Chen_-_To_ferment_or_not_to_ferment_Sceletium_tortuos",
+      "destination_dir": "driftlayra/backend/data/extractions/1bc2a3f2074e8af605440bb35b11f266259dce4bba593804286bf763104b5994",
+      "doc_id": "1bc2a3f2074e8af605440bb35b11f266259dce4bba593804286bf763104b5994",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_174449_c3c1141a_2019_-_Druart_-_Emerging_Roles_of_Complement_in_Psychiatric_",
+      "destination_dir": "driftlayra/backend/data/extractions/acae3fbeef1f6add2a872e168e3be90c494e77731db0ab742da9c8e3d9b95226",
+      "doc_id": "acae3fbeef1f6add2a872e168e3be90c494e77731db0ab742da9c8e3d9b95226",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_174511_59db8ab5_2019_-_JAPR_-_JAPR_Galley_Proof",
+      "destination_dir": "driftlayra/backend/data/extractions/03a21fca7924b11edfbdf7368b5f07bbbb6ca1bd163063bcb8fd0540b730df13",
+      "doc_id": "03a21fca7924b11edfbdf7368b5f07bbbb6ca1bd163063bcb8fd0540b730df13",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_174531_e0089470_2019_-_Kiraly_-_Neuroimmune_mechanisms_of_psychostimulant_an",
+      "destination_dir": "driftlayra/backend/data/extractions/3d59775f50324ae00d246f5f64bfb5a1131186bd0c34a98ac2deb0cb041b7d0d",
+      "doc_id": "3d59775f50324ae00d246f5f64bfb5a1131186bd0c34a98ac2deb0cb041b7d0d",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_174604_7a9eb207_2019_-_Koob_-_Neurocircuitry_of_Addiction",
+      "destination_dir": "driftlayra/backend/data/extractions/06622a35a6789bcf22cd7b982177703c9464bb7fd079b9ba8dc15420ad133e7c",
+      "doc_id": "06622a35a6789bcf22cd7b982177703c9464bb7fd079b9ba8dc15420ad133e7c",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_174612_6558b822_2019_-_Makolo_-_Mesembrine_-_The_archetypal_psycho-active_Sc",
+      "destination_dir": "driftlayra/backend/data/extractions/446766f75b772164e9c9bbf25c183c756dd0c09af8ae481bf85b746b4d5d4908",
+      "doc_id": "446766f75b772164e9c9bbf25c183c756dd0c09af8ae481bf85b746b4d5d4908",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_174659_ed8bcb42_2019_-_Manganyi_-_Antibacterial_activity_of_endophytic_fungi",
+      "destination_dir": "driftlayra/backend/data/extractions/eea280366246aa9d8fdd4e17424423095c5f5c04e0545f8831b9003ca4543f53",
+      "doc_id": "eea280366246aa9d8fdd4e17424423095c5f5c04e0545f8831b9003ca4543f53",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_174752_36c896b6_2019_-_Mintah_-_Medicinal_Plants_for_Treatment_of_Prevalent_",
+      "destination_dir": "driftlayra/backend/data/extractions/577aa5df2f9723fdd3c8443acd31b664f6534dccb70042d15830a3a138ed6604",
+      "doc_id": "577aa5df2f9723fdd3c8443acd31b664f6534dccb70042d15830a3a138ed6604",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_174753_33ac7dcc_2019_-_Sanchez_-_Anxiety_in_obesity_-_Is_neuroinflammation_t",
+      "destination_dir": "driftlayra/backend/data/extractions/a98dd4fe258c7fd81b667424ee32d2074868becdf3221a95d8de821a93ac441e",
+      "doc_id": "a98dd4fe258c7fd81b667424ee32d2074868becdf3221a95d8de821a93ac441e",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_174823_c6cf6d7e_2019_-_Wyk_-_Ethnobotanical_research_in_sub-Saharan_Africa_-",
+      "destination_dir": "driftlayra/backend/data/extractions/85bfd77c6fffbfa150b23bbb9942a79527d689fa58e5cb6481cf4ea821d0f9ec",
+      "doc_id": "85bfd77c6fffbfa150b23bbb9942a79527d689fa58e5cb6481cf4ea821d0f9ec",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_174834_bb3cad57_2019_-_Yin_-_Sceletorines_A_and_B_two_minor_novel_dimeric_al",
+      "destination_dir": "driftlayra/backend/data/extractions/860ac564e8bfc965037f00c7dae2d4e8e5b167683e8f8972134b4944e439e94f",
+      "doc_id": "860ac564e8bfc965037f00c7dae2d4e8e5b167683e8f8972134b4944e439e94f",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_174842_7bb4ff37_2020_-_Akinyede_-_Review_Ethnopharmacology_Therapeutic_Prope",
+      "destination_dir": "driftlayra/backend/data/extractions/7253eb2a21a4eb1ebe6b109677e06a3f7e3321d2db54ed31549accd4601549bb",
+      "doc_id": "7253eb2a21a4eb1ebe6b109677e06a3f7e3321d2db54ed31549accd4601549bb",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_174910_cb3e181c_2020_-_Badmaev3_-_Sceletium_tortuosum_Zembrin_ameliorates_ex",
+      "destination_dir": "driftlayra/backend/data/extractions/2364c5b098e4baf420f58b0ea237448dd3544724ccf9951ffbfcaab16a78618a",
+      "doc_id": "2364c5b098e4baf420f58b0ea237448dd3544724ccf9951ffbfcaab16a78618a",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_174913_97fa5908_2020_-_Bhat_-_Phosphodiesterase-4_enzyme_as_a_therapeutic_ta",
+      "destination_dir": "driftlayra/backend/data/extractions/9c9a8317bd193a94394f8295686d3dc73edf24f2b92abd9d086206ab72ebdec7",
+      "doc_id": "9c9a8317bd193a94394f8295686d3dc73edf24f2b92abd9d086206ab72ebdec7",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_174941_f0040ba6_2020_-_Carlier_-_Pharmacology_of_Herbal_Sexual_Enhancers_A_R",
+      "destination_dir": "driftlayra/backend/data/extractions/36c9618847b67ee60c001832298f2eb6ca5b2ef9912750bd1ea4dba7b7622c57",
+      "doc_id": "36c9618847b67ee60c001832298f2eb6ca5b2ef9912750bd1ea4dba7b7622c57",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_175012_859ddd93_2020_-_El-Raouf_-_Taxonomic_significance_of_leaves_in_family",
+      "destination_dir": "driftlayra/backend/data/extractions/71966000e650a8a6a193f633a17214dcc2dfca2b94d63eec6aa55428b853c0ea",
+      "doc_id": "71966000e650a8a6a193f633a17214dcc2dfca2b94d63eec6aa55428b853c0ea",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_175112_49c83b39_2020_-_Faber_-_Variabilities_in_alkaloid_concentration_of_Sc",
+      "destination_dir": "driftlayra/backend/data/extractions/cadd970e22144ef08b6bf928f89e7c02062b721c5431eb00b94d8dd00d14fd82",
+      "doc_id": "cadd970e22144ef08b6bf928f89e7c02062b721c5431eb00b94d8dd00d14fd82",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_175119_9ff29227_2020_-_MD_-_Prevalence_of_symptoms_of_anxiety_and_depression",
+      "destination_dir": "driftlayra/backend/data/extractions/ae5150a5bde747a67774636cdf5a87b24cde0102526e59a2154bbc9af4e81229",
+      "doc_id": "ae5150a5bde747a67774636cdf5a87b24cde0102526e59a2154bbc9af4e81229",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_175211_2056bc36_2020_-_Maphanga_-_Screening_selected_medicinal_plants_for_po",
+      "destination_dir": "driftlayra/backend/data/extractions/ff12b62b0b485e9e9b3d41d1ebeea36c640574e9f6ad21aa52afb176ae4f27ae",
+      "doc_id": "ff12b62b0b485e9e9b3d41d1ebeea36c640574e9f6ad21aa52afb176ae4f27ae",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_175218_9f59172a_2020_-_Said_-_Antidepressant_potential_of_Mesembryanthemum_c",
+      "destination_dir": "driftlayra/backend/data/extractions/deb6d1258cd8fa01876f56d9f7f3651c11495b6bbb40637d05760f72101a3361",
+      "doc_id": "deb6d1258cd8fa01876f56d9f7f3651c11495b6bbb40637d05760f72101a3361",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_175307_edf1a56d_2020_-_Unknown_-_Journal_of_Medical_Research_and_Practice",
+      "destination_dir": "driftlayra/backend/data/extractions/02423ba6776448a4d580e12344b782c4452fee010228be8bb9dde6a0a298430e",
+      "doc_id": "02423ba6776448a4d580e12344b782c4452fee010228be8bb9dde6a0a298430e",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_175338_d9f64f7c_2020_-_al._-_Ergogenic_Effects_of_8_Days_of_Sceletium_tortuo",
+      "destination_dir": "driftlayra/backend/data/extractions/7cf96c73ad07ecd2e02f96316c91fe60752b3eea5d4d08103f5f92139277dd82",
+      "doc_id": "7cf96c73ad07ecd2e02f96316c91fe60752b3eea5d4d08103f5f92139277dd82",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_175403_f6d0299d_2021_-_Amit_-_In_Silico_Docking_Analysis_of_Antidepressant_P",
+      "destination_dir": "driftlayra/backend/data/extractions/17eaaa5e40da73d2b4b845313b6d7ec87f8599f06372faa614c96c47f50f2bb4",
+      "doc_id": "17eaaa5e40da73d2b4b845313b6d7ec87f8599f06372faa614c96c47f50f2bb4",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_175406_84caf710_2021_-_Ateba_-_A_Chewable_Cure_Kanna_Biological_and_Pharmace",
+      "destination_dir": "driftlayra/backend/data/extractions/adf2cbeef1cd6de51c128186bc964b97704bf01d76500a7dd8b48e78d8619b42",
+      "doc_id": "adf2cbeef1cd6de51c128186bc964b97704bf01d76500a7dd8b48e78d8619b42",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_175428_312fe681_2021_-_Berk_-_Plant-based_Medicines_Phytoceuticals_in_the_Tr",
+      "destination_dir": "driftlayra/backend/data/extractions/93b1fff3b887d02417c5d0e1bc5116e7c379ec45a81b901b03f03db3af496d97",
+      "doc_id": "93b1fff3b887d02417c5d0e1bc5116e7c379ec45a81b901b03f03db3af496d97",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_175444_e94ff814_2021_-_Gericke_-_An_acute_dose-ranging_evaluation_of_the_ant",
+      "destination_dir": "driftlayra/backend/data/extractions/b49551777f55419e2e02367904846330de2e4dd61961d999f91e38c280f34483",
+      "doc_id": "b49551777f55419e2e02367904846330de2e4dd61961d999f91e38c280f34483",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_175505_10da471b_2021_-_Luo_-_Asymmetric_total_synthesis_and_antidepressant_a",
+      "destination_dir": "driftlayra/backend/data/extractions/0aca62844ea22babe406783fd6165f447e5d375cf47aa24ecafa2be7dde2a511",
+      "doc_id": "0aca62844ea22babe406783fd6165f447e5d375cf47aa24ecafa2be7dde2a511",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_175526_674e7e29_2021_-_Mandyam_-_Plasticity_in_the_Hippocampus_Neurogenesis_",
+      "destination_dir": "driftlayra/backend/data/extractions/686da3b38ea4bd83e83f2da7a38b33d966b03c7c1f5780900a3962a355743b6d",
+      "doc_id": "686da3b38ea4bd83e83f2da7a38b33d966b03c7c1f5780900a3962a355743b6d",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_175536_061d38f6_2021_-_Namba_-_Neuroimmune_Mechanisms_as_Novel_Treatment_Tar",
+      "destination_dir": "driftlayra/backend/data/extractions/cb516a3e7be4614a602d23ce8f82326d12f690795b571c63828e55885d705e25",
+      "doc_id": "cb516a3e7be4614a602d23ce8f82326d12f690795b571c63828e55885d705e25",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_175614_956223cc_2021_-_Olatunji_-_Sceletium_tortuosum_A_review_on_its_phytoc",
+      "destination_dir": "driftlayra/backend/data/extractions/3ad0751293dd273d47474c76d38511b2c57ee4e84a969d8ac71bfc3bc35cc163",
+      "doc_id": "3ad0751293dd273d47474c76d38511b2c57ee4e84a969d8ac71bfc3bc35cc163",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_175653_7d424871_2021_-_Rombaut_-_Rombaut_-_PDE_inhibition_in_distinct_cell_t",
+      "destination_dir": "driftlayra/backend/data/extractions/6a28f41e6922ffb84122f3bb35bfbda6bae1c386deb1b240a3d1c14a28727286",
+      "doc_id": "6a28f41e6922ffb84122f3bb35bfbda6bae1c386deb1b240a3d1c14a28727286",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_175707_13ec08e1_2021_-_Sreekissoon_-_In_vitro_and_ex_vivo_vegetative_propaga",
+      "destination_dir": "driftlayra/backend/data/extractions/a803aa84b125c388e9e51fc091c09dbd123a11c4bb7cfdd65aa9733b1614e2b0",
+      "doc_id": "a803aa84b125c388e9e51fc091c09dbd123a11c4bb7cfdd65aa9733b1614e2b0",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_175746_866e0f17_2021_-_al_-_Conceptual_framework_for_psychosocial_health_man",
+      "destination_dir": "driftlayra/backend/data/extractions/b214c728627cd94b5194ca71e717d2018a83af3369e3ed6cbe4cb746e04a6313",
+      "doc_id": "b214c728627cd94b5194ca71e717d2018a83af3369e3ed6cbe4cb746e04a6313",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_175750_f867d80e_2021_-_al._-_Sceletium_for_Managing_Anxiety_Depression_and_C",
+      "destination_dir": "driftlayra/backend/data/extractions/a365679064d32324fe7594bd2fcded488f0ec1cea34b427c130cb7fe408aad30",
+      "doc_id": "a365679064d32324fe7594bd2fcded488f0ec1cea34b427c130cb7fe408aad30",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_175822_cb311b78_2022_-_Jun_-_A_network_pharmacology-based_approach_to_explor",
+      "destination_dir": "driftlayra/backend/data/extractions/e716f959056103413d531a091b61e1dcd8ac5186536186ec2687f8ac6f8dc4a2",
+      "doc_id": "e716f959056103413d531a091b61e1dcd8ac5186536186ec2687f8ac6f8dc4a2",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_175842_51fbf21b_2022_-_Kalicharan_-_Ethnopharmacology_and_biological_activit",
+      "destination_dir": "driftlayra/backend/data/extractions/6ed7a86a1f94adb0afdca277f6ae43475b02d33e59b00ce7b5506d7b2f0288b8",
+      "doc_id": "6ed7a86a1f94adb0afdca277f6ae43475b02d33e59b00ce7b5506d7b2f0288b8",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_175911_30f18fab_2022_-_Maphanga_-_Mesembryanthemum_tortuosum_L._alkaloids_mo",
+      "destination_dir": "driftlayra/backend/data/extractions/31d7ecadae9de55d4eebac9e80af2eaf66a1f53b40aa80145562d55bfc770bc3",
+      "doc_id": "31d7ecadae9de55d4eebac9e80af2eaf66a1f53b40aa80145562d55bfc770bc3",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_175946_a41fb5a0_2022_-_PI_-_Psychological_Effects_of_8_Weeks_Supplementation",
+      "destination_dir": "driftlayra/backend/data/extractions/2c9a5b31fd53fb61ca413c850b3960ab862304a4bd9c41efd5187b7ab547b356",
+      "doc_id": "2c9a5b31fd53fb61ca413c850b3960ab862304a4bd9c41efd5187b7ab547b356",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_180017_f5ec6a58_2022_-_Smith_-_First_People_The_Lost_History_of_the_Khoisan",
+      "destination_dir": "driftlayra/backend/data/extractions/ce0b4fa827cb6f0d2096b0c1d084a5c9ef732113e7a52a708a9abd94772b87bb",
+      "doc_id": "ce0b4fa827cb6f0d2096b0c1d084a5c9ef732113e7a52a708a9abd94772b87bb",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_180022_95fd395a_2022_-_al._-_Antidepressant_Effects_of_South_African_Plants_",
+      "destination_dir": "driftlayra/backend/data/extractions/adf86da8bd062667f07e8f0dfd706c24bb20b5f4fc9fd6915819d3efe8635363",
+      "doc_id": "adf86da8bd062667f07e8f0dfd706c24bb20b5f4fc9fd6915819d3efe8635363",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_180132_f4eda85f_2023_-_ESSM_-_KH-001_alkaloid_delays_ejaculation_in_PCA_rat_",
+      "destination_dir": "driftlayra/backend/data/extractions/37e9026a6acc778e9e24ef7d4a29ccdc1205a2768c75936c816071bb392f6003",
+      "doc_id": "37e9026a6acc778e9e24ef7d4a29ccdc1205a2768c75936c816071bb392f6003",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_180146_b689f6c8_2023_-_Gericke_-_Sceletium_tortuosum_-derived_mesembrine_sig",
+      "destination_dir": "driftlayra/backend/data/extractions/d8b98a5de75b070c0e21dccd10537266ab1f357aa94703c25a2aed2180aa87bd",
+      "doc_id": "d8b98a5de75b070c0e21dccd10537266ab1f357aa94703c25a2aed2180aa87bd",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_180236_db8e21df_2023_-_Plant_-_The_Importance_of_Sceletium_tortuosum_L._N.E.",
+      "destination_dir": "driftlayra/backend/data/extractions/10ae08204a6731805389864e2662fdf7def46be4fe4eb11e43263cb2c2045fa5",
+      "doc_id": "10ae08204a6731805389864e2662fdf7def46be4fe4eb11e43263cb2c2045fa5",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_180251_61e7ee5c_2023_-_Sibeko_-_Traditional_perinatal_plant_knowledge_in_Sub",
+      "destination_dir": "driftlayra/backend/data/extractions/a6bb044efb6aec7c737be1c3272f6b0a6aa46af603aaf3a36980b82e7d8dffa2",
+      "doc_id": "a6bb044efb6aec7c737be1c3272f6b0a6aa46af603aaf3a36980b82e7d8dffa2",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_180313_63cbf3f9_2023_-_Viljoen_-_The_South_African_Herbal_Pharmacopoeia_Mono",
+      "destination_dir": "driftlayra/backend/data/extractions/47bb9f34dbff49f8a26fd5c726dec7f227222beb0c56bd8e70f360b55cade0bc",
+      "doc_id": "47bb9f34dbff49f8a26fd5c726dec7f227222beb0c56bd8e70f360b55cade0bc",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_180424_ad817ee7_2023_-_Wynberg_-_Biopiracy_Crying_wolf_or_a_lever_for_equity",
+      "destination_dir": "driftlayra/backend/data/extractions/d0bc7d05fd4eb5f3f9f60e3446a144d66c3748bdf1a697a9dcf876f62aecb05d",
+      "doc_id": "d0bc7d05fd4eb5f3f9f60e3446a144d66c3748bdf1a697a9dcf876f62aecb05d",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_180529_4cb087ff_2023_-_Yates_-_Determinants_of_Addiction_Neurobiological_Beh",
+      "destination_dir": "driftlayra/backend/data/extractions/7fcda9a247f3e82be7a72ce6ae277ec124c17ed7c8b2000c7cddb27ff1c0e9fe",
+      "doc_id": "7fcda9a247f3e82be7a72ce6ae277ec124c17ed7c8b2000c7cddb27ff1c0e9fe",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_181034_f1cafed4_2024_-_Pickrell1_-_The_genetic_prehistory_of_southern_Africa",
+      "destination_dir": "driftlayra/backend/data/extractions/8a63f953bdfcc05dddf86ee2569fef09c175ddc936459cf0b6af4e6c9ed06994",
+      "doc_id": "8a63f953bdfcc05dddf86ee2569fef09c175ddc936459cf0b6af4e6c9ed06994",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_181147_ab3a1421_2024_-_Stafford_-_Skeletons_in_the_closet_Using_a_bibliometr",
+      "destination_dir": "driftlayra/backend/data/extractions/776e4f547dde553eb90f31d8bff9ed6302db1a20a92b0128de10821b59aecf6e",
+      "doc_id": "776e4f547dde553eb90f31d8bff9ed6302db1a20a92b0128de10821b59aecf6e",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_181151_364a9886_2025_-_Cuomo_-_Inflammatory_and_Immune_Biomarkers_in_Mood_Di",
+      "destination_dir": "driftlayra/backend/data/extractions/2efc8f741e93b0c0d084c2ee2e0ec28b62d44d72456a9acffae0da885b372a6c",
+      "doc_id": "2efc8f741e93b0c0d084c2ee2e0ec28b62d44d72456a9acffae0da885b372a6c",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_181233_e11e5d05_2025_-_Hammam_-_Comparative_study_of_the_bioactivities_of_Me",
+      "destination_dir": "driftlayra/backend/data/extractions/0cc02816f2f93948f7dcf55a9321bf7e477d2e7e678c77ff6c67fa4a664c5bcd",
+      "doc_id": "0cc02816f2f93948f7dcf55a9321bf7e477d2e7e678c77ff6c67fa4a664c5bcd",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_181322_3c929428_2025_-_Harvey_-_Neuro-Inflammatory_and_Behavioral_Changes_Ar",
+      "destination_dir": "driftlayra/backend/data/extractions/2b19c2021fa59880b760a4b053c96c185cad043ff5a1184a3998f153812a4200",
+      "doc_id": "2b19c2021fa59880b760a4b053c96c185cad043ff5a1184a3998f153812a4200",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_181333_a2dee350_2025_-_Kaschula_-_Differential_impact_of_extracts_from_disti",
+      "destination_dir": "driftlayra/backend/data/extractions/6b7a120daa604a8066516dea689688937da295a941ed8f5425b8a901c6b8703c",
+      "doc_id": "6b7a120daa604a8066516dea689688937da295a941ed8f5425b8a901c6b8703c",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_181446_6b7933a3_2025_-_Lepule_-_Neuroprotective_and_neurorestorative_propert",
+      "destination_dir": "driftlayra/backend/data/extractions/e44ac75707f5203e115751e4de43d8cfe55175a32264f8ab3069d72f41753654",
+      "doc_id": "e44ac75707f5203e115751e4de43d8cfe55175a32264f8ab3069d72f41753654",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_181534_8b8de553_2025_-_ed._-_The_Indigenous_World",
+      "destination_dir": "driftlayra/backend/data/extractions/49380199c00df6d1a752e852bda5e67cee6069b765f043e34ff75148214ffc67",
+      "doc_id": "49380199c00df6d1a752e852bda5e67cee6069b765f043e34ff75148214ffc67",
+      "status": "move",
+      "note": ""
+    },
+    {
+      "source_dir": "driftlayra/backend/data/extractions/20260131_225349_47958f15_2024_-_Kang_-_The_Glucose-Lowering_Effect_of_Mesembryanthemu",
+      "destination_dir": "driftlayra/backend/data/extractions/7382843b9409386f14776585135629d6431917d0eb89454746dfb2c669a25098",
+      "doc_id": "7382843b9409386f14776585135629d6431917d0eb89454746dfb2c669a25098",
+      "status": "move",
+      "note": ""
+    }
+  ]
+}
