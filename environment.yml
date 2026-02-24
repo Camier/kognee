@@ -1,0 +1,40 @@
+name: cognee-tez
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  # Core Python (Cognee requires 3.9-3.12, using 3.11 for stability)
+  - python=3.11
+  - pip
+  
+  # System packages (pre-built binaries from conda-forge)
+  - psycopg2-binary>=2.9.0    # PostgreSQL adapter (pre-built, no compilation)
+  - python-dotenv             # Environment variable management
+  
+  # Development tools
+  - pytest>=7.0.0
+  - pytest-asyncio>=0.21.0
+  - jupyter                   # Interactive notebooks
+  - ipython                   # Enhanced Python shell
+  
+  # Code quality (optional but recommended)
+  - ruff                      # Fast Python linter
+  - mypy                      # Type checking
+  
+  # Utilities
+  - pyyaml                    # YAML parsing
+  - requests                  # HTTP requests
+  
+  # Pip dependencies for packages not available in conda-forge
+  - pip:
+      - "cognee==0.5.2"       # Cognee RAG framework
+      - pgvector>=0.2.0        # pgvector Python bindings
+      - neo4j-python-driver>=5.0.0  # Neo4j driver
+      - fastembed              # Fast embedding models
+      - litellm>=1.0.0         # LiteLLM proxy client
+
+# Environment metadata
+# Usage:
+#   mamba env create -f environment.yml
+#   mamba activate cognee-tez
+#   python -c "import cognee; print(cognee.__version__)"
