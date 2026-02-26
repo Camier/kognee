@@ -1,150 +1,234 @@
-# TEZ - Graph RAG Experiments
+# Kognee - Cognee-based Graph RAG Experiments
 
-Multi-project ethnopharmacology RAG: Neo4j knowledge graph + Milvus vector search + LiteLLM proxy.
+Standalone ethnopharmacology Graph RAG project using Cognee framework with Neo4j knowledge graph + PostgreSQL/pgvector vector search + LiteLLM proxy.
 
-## Projects
+> **⚠️ Docker-Free Project**: This project runs directly on the host using Mamba/Python. All services (Neo4j, PostgreSQL, LiteLLM) must be running externally on the host or via Docker Compose in a **different project** (see TEZ stack).
 
-| Project | Stack | Port | Test |
-|---------|-------|------|------|
-| graph_rag | Python 3.11+ / FastAPI + Neo4j + Milvus | :8000 | `pytest` (80% gate) |
-| frontend | Node 20+ / Nuxt 3 + Vue 3 + Pinia | :3000 | `npm run test` |
+## Current Status
 
-## Build / Test Commands
+| Component | State |
+|-----------|-------|
+| **Corpus** | ✅ Ingested (129 papers) |
+| **Knowledge Graph** | ✅ Built in Neo4j |
+| **Vectors** | ✅ Stored in PostgreSQL/pgvector |
+| **Dataset** | `ethnopharma_corpus` |
 
-### Backend (graph_rag)
+## Stack
 
-```bash
-cd graph_rag
-pip install -e ".[dev]"          # Core + dev dependencies
+| Component | Technology | Host | Port | Notes |
+|-----------|------------|------|------|-------|
+| **Framework** | Cognee 0.5.2 | — | — | Python package via Mamba |
+| **Graph DB** | Neo4j | localhost | 7687 (bolt), 7474 (HTTP) | Must run externally |
+| **Vector DB** | PostgreSQL + pgvector | localhost | 5434 | Must run externally |
+| **LLM Proxy** | LiteLLM | localhost | 4000 | Must run externally |
+| **Embedding** | FastEmbed (local) | — | — | No API calls |
+| **Runtime** | Python 3.11 + Mamba | — | — | Host machine |
 
-# Linting
-ruff check src/ tests/            # Check code
-ruff format src/ tests/           # Format code
+## Project Structure
 
-# Type checking
-mypy src/ --ignore-missing-imports
-
-# Testing
-pytest tests/test_file.py::test_function -v  # Single test
-pytest -m unit                   # Unit tests only
-pytest -m integration            # Integration tests only
-pytest -m "not slow"            # Skip slow tests
-pytest tests/ -v --cov=src --cov-fail-under=80  # Full suite
+```
+kognee/
+├── datalab_extraction/              # 129 ethnopharmacology papers (ingested)
+│   └── {YEAR} - {Author} - {Title}/
+│       ├── extracted/extraction.json    # Metadata
+│       └── render/document.md           # Full text
+├── scripts/
+│   ├── ingest_datalab.py           # Ingestion pipeline (run once)
+│   ├── reset_cognee_state.py       # Reset graph + vectors
+│   ├── verify_setup.py             # Service connectivity check
+│   └── academic/                   # Academic pipeline CLIs + implementation modules
+├── tests/                          # Pytest suite
+├── examples/                       # Usage examples
+│   └── 01_basic_ingestion.py
+├── docs/                           # Cognee documentation
+├── reports/
+│   ├── data_quality/               # Corpus quality audit outputs
+│   └── eval/                       # DeepEval artifacts
+├── environment.yml                 # Mamba environment
+└── .env.example                    # Configuration template
 ```
 
-### Frontend (frontend)
+## Commands
+
+### Environment
 
 ```bash
-cd frontend
-npm ci                           # Clean install
-npm run lint                     # ESLint
-npm run lint:fix                # ESLint auto-fix
-npm run test                    # Vitest unit tests
-npm run test:e2e                # Playwright E2E
-npm run build                   # Production build
-npm run dev                     # Dev server
+mamba activate cognee-tez
 ```
 
-### Infrastructure
+### Verify Services
 
 ```bash
-docker compose up -d neo4j milvus redis
-curl http://localhost:8000/health      # Backend health
+python scripts/verify_setup.py
 ```
 
-## Code Style Guidelines
+### Query the Graph
 
-### Python (graph_rag)
-
-| Convention | Rule |
-|------------|------|
-| **Formatting** | ruff format |
-| **Linting** | ruff check |
-| **Type Check** | mypy strict (`--ignore-missing-imports`) |
-| **Imports** | Absolute via `graph_rag.src` |
-| **Pydantic** | v2 only |
-| **Testing** | pytest with fixtures in `conftest.py` |
-
-**Required patterns:**
 ```python
-# Import torch at function level
-def generate_embeddings(text: str) -> list[float]:
-    import torch  # Lazy import
-    ...
+import asyncio
+import cognee
+from cognee.api.v1.search import SearchType
 
-# Use UNWIND for batch Cypher
-query = """
-UNWIND $records AS record
-MERGE (e:Entity {id: record.id})
-"""
+async def query():
+    # Semantic search (vector similarity)
+    results = await cognee.search(
+        query_text="What is mesembrine?",
+        query_type=SearchType.CHUNKS,
+        top_k=5
+    )
+    
+    # Graph search (knowledge graph traversal + LLM)
+    results = await cognee.search(
+        query_text="Which plants contain mesembrine?",
+        query_type=SearchType.GRAPH_COMPLETION,
+        top_k=5
+    )
 
-# Scripts must support --dry-run
-class DataImporter:
-    def run(self, dry_run: bool = False) -> None:
-        if dry_run:
-            self._preview()
-        else:
-            self._execute()
+asyncio.run(query())
 ```
 
-### TypeScript/JavaScript (frontend)
+### Reset & Re-ingest (if needed)
 
-| Convention | Rule |
-|------------|------|
-| **Formatting** | Prettier (via ESLint) |
-| **Linting** | ESLint flat config |
-| **Framework** | Vue 3 script-setup only |
-| **State** | Pinia stores only |
-| **SSR** | Disabled (`ssr: false`) |
+```bash
+# Reset specific dataset
+python scripts/reset_cognee_state.py --dataset ethnopharma_corpus
 
-**Required patterns:**
-```typescript
-// Type-based props
-const props = defineProps<{ query: string; results: SearchResult[] }>();
+# Full reset (graph + vectors + metadata + cache)
+python scripts/reset_cognee_state.py
 
-// Pinia store
-export const useQueryStore = defineStore('query', () => {
-  const history = ref<Query[]>([]);
-  return { history };
-});
+# Re-ingest
+python scripts/ingest_datalab.py
+```
+
+### Testing
+
+```bash
+pytest tests/ -v
+```
+
+## Environment Variables
+
+| Variable | Default | Description |
+|----------|---------|-------------|
+| `GRAPH_DATABASE_URL` | `bolt://localhost:7687` | Neo4j connection |
+| `GRAPH_DATABASE_NAME` | `kognee` | Neo4j database |
+| `GRAPH_DATABASE_USERNAME` | `neo4j` | Neo4j user |
+| `GRAPH_DATABASE_PASSWORD` | — | Neo4j password |
+| `DB_HOST` | `localhost` | PostgreSQL host |
+| `DB_PORT` | `5434` | PostgreSQL port (non-standard) |
+| `DB_NAME` | `cognee_vectors` | PostgreSQL database |
+| `DB_USERNAME` | `cognee` | PostgreSQL user |
+| `DB_PASSWORD` | — | PostgreSQL password |
+| `VECTOR_DB_PROVIDER` | `pgvector` | Vector backend |
+| `LLM_PROVIDER` | `openai` | LLM provider (via LiteLLM) |
+| `LLM_MODEL` | `openai/minimax/minimax-m2.5` | Model route |
+| `LLM_ENDPOINT` | `http://localhost:4000/v1` | LiteLLM proxy |
+| `LLM_API_KEY` | — | LiteLLM virtual key (sk-...) |
+| `STRUCTURED_OUTPUT_FRAMEWORK` | `baml` | Structured output backend |
+| `BAML_LLM_*` | — | BAML LLM config (same as LLM_*) |
+| `EMBEDDING_PROVIDER` | `fastembed` | Embedding provider |
+| `EMBEDDING_MODEL` | `BAAI/bge-large-en-v1.5` | Embedding model |
+| `EMBEDDING_DIMENSIONS` | `1024` | Vector dimensions |
+
+## Cognee API Patterns
+
+```python
+import cognee
+from cognee.api.v1.search import SearchType
+
+# Add documents
+await cognee.add(text_or_path, dataset_name="ethnopharma_corpus")
+
+# Build knowledge graph
+await cognee.cognify(datasets=["ethnopharma_corpus"])
+
+# Search
+results = await cognee.search(
+    query_text="...",
+    query_type=SearchType.CHUNKS,  # or GRAPH_COMPLETION
+    top_k=5
+)
+
+# Reset
+await cognee.prune.prune_data()
+await cognee.prune.prune_system(graph=True, vector=True, metadata=True)
 ```
 
 ## Cross-Cutting Rules
 
 | Rule | Description |
 |------|-------------|
-| **Zero mocks** | No `vi.mock`, `jest.mock`, `unittest.mock` |
-| **No type suppression** | No `as any`, `@ts-ignore` |
-| **No secrets** | `.env` in `.gitignore`, secrets in `~/.007` |
-| **Scoped edits** | One subproject per task |
+| **Zero mocks** | No `unittest.mock`, use real services |
+| **No type suppression** | No `# type: ignore`, fix the type |
+| **No secrets** | `.env` in `.gitignore` |
+| **Dry-run required** | All destructive scripts support `--dry-run` |
+| **Timeout guards** | All I/O operations have timeouts |
+| **Async throughout** | Use `asyncio` for all Cognee operations |
 
 ## Anti-Patterns
 
-- `import torch` at module level (use function-level)
-- Individual Cypher queries in loops (use `UNWIND`)
+- Direct LLM API calls (use LiteLLM at `localhost:4000/v1`)
 - Scripts without `--dry-run` support
-- Direct LLM API calls (use LiteLLM at `:4000/v1`)
-- Enabling SSR in frontend
-- State outside Pinia stores
-- Hardcoded entity colors
-
-## Environment Variables
-
-| Variable | Default | Description |
-|----------|---------|-------------|
-| `NEO4J_URI` | `bolt://localhost:7687` | Neo4j |
-| `NEO4J_DATABASE` | `tez` | Database name |
-| `MILVUS_HOST` | `localhost:19530` | Milvus |
-| `LITELLM_API_BASE` | `http://localhost:4000/v1` | LLM proxy |
-
-## CI/CD
-
-| Workflow | Checks |
-|----------|--------|
-| `ci-backend.yml` | ruff, pip-compile, mypy strict, pytest 80% |
-| `ci-frontend.yml` | ESLint, TypeScript, build, Playwright E2E |
+- Bare `except:` clauses
+- Missing timeout on async operations
+- Hardcoded paths (use environment variables)
+- MiniMax with `STRUCTURED_OUTPUT_FRAMEWORK=instructor` (use `baml`)
 
 ## Search Scope
 
-**Scan:** `frontend/`, `graph_rag/`
-**Avoid:** `infra/milvus/volumes/**`, `data/extractions/**`, `*.venv/**`, `node_modules/**`
+**Scan:** `scripts/`, `tests/`, `examples/`, `docs/`
+**Avoid:** `datalab_extraction/**`, `.cognee_system/**`, `*.venv/**`, `__pycache__/`
+
+## Troubleshooting
+
+### "cognee: command not found"
+```bash
+mamba activate cognee-tez
+```
+
+### Neo4j connection fails
+```bash
+# Check Neo4j is running and accessible
+curl http://localhost:7474
+
+# If using Neo4j Desktop, ensure the database is started
+# If using Docker, start via: docker run -p 7474:7474 -p 7687:7687 -e NEO4J_AUTH=neo4j/password neo4j
+```
+
+### PostgreSQL connection fails
+```bash
+# Check PostgreSQL is running on port 5434
+psql -h localhost -p 5434 -U cognee -d cognee_vectors -c "SELECT 1"
+
+# If not running, start PostgreSQL with pgvector:
+# docker run -p 5434:5432 -e POSTGRES_PASSWORD=password -e POSTGRES_DB=cognee_vectors postgres
+
+# Verify pgvector extension
+psql -h localhost -p 5434 -U cognee -d cognee_vectors -c "CREATE EXTENSION IF NOT EXISTS vector;"
+```
+
+### LiteLLM connection fails
+```bash
+# Check LiteLLM is running
+curl http://localhost:4000/v1/models
+
+# Verify API key format (must start with sk-)
+echo $LLM_API_KEY
+```
+
+### MiniMax + Instructor incompatibility
+Set `STRUCTURED_OUTPUT_FRAMEWORK=baml` in `.env` and configure BAML LLM variables:
+```bash
+BAML_LLM_PROVIDER=openai
+BAML_LLM_MODEL=openai/minimax/minimax-m2.5
+BAML_LLM_ENDPOINT=http://localhost:4000/v1
+BAML_LLM_API_KEY=sk-litellm-...
+```
+
+## Evaluation Results
+
+DeepEval evaluation files exist:
+- `reports/eval/deepeval_answers_ethnopharma.json` (222KB)
+- `reports/eval/deepeval_answers_ethnopharma_extended.json` (1.2MB)
+- `reports/eval/deepeval_metrics_ethnopharma.json` (222KB)
+- `reports/eval/deepeval_metrics_ethnopharma_extended.json` (1.2MB)
